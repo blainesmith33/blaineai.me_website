@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>blAIne Prototype v0</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="shell">
+    <section id="splash" class="screen active">
+      <h1 class="logo">bl<span>AI</span>ne</h1>
+      <button id="initBtn" class="init-btn" type="button">Initialize <span class="blai-name">bl<span class="ai">AI</span>ne</span></button>
+
+    </section>
+
+    <section id="welcome" class="screen">
+      <p class="system-line hidden">blAIne initialized</p>
+      <div id="conversation" class="conversation" aria-live="polite"></div>
+
+      <form id="nameForm" class="name-form hidden">
+        <label for="visitorName">What should I call you?</label>
+        <div class="name-row">
+          <input id="visitorName" name="visitorName" type="text" autocomplete="name">
+          <button type="submit">Continue</button>
+        </div>
+      </form>
+
+      <div id="orientationChoices" class="choice-grid hidden"></div>
+    </section>
+    <button id="resetBtn" class="reset-btn" type="button">Reset Prototype</button>
+    <button id="settingsBtn" class="settings-btn" type="button">Settings</button>
+
+    <section id="settingsPanel" class="settings-panel hidden" aria-label="Interface settings">
+      <div class="settings-card">
+        <p class="settings-status">INTERFACE SETTINGS</p>
+        <h2 class="settings-title">Text Output Speed</h2>
+        <div id="settingsSpeedChoices" class="settings-choice-grid"></div>
+      </div>
+    </section>
+
+    <p class="principles-footer"><span class="footer-accent">T</span>ransparency • <span class="footer-accent">H</span>onesty • <span class="footer-accent">A</span>gency</p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,135 @@
+window.addEventListener("DOMContentLoaded", function () {
+  const initBtn = document.getElementById("initBtn");
+  const splash = document.getElementById("splash");
+  const welcome = document.getElementById("welcome");
+  const conversation = document.getElementById("conversation");
+  const nameForm = document.getElementById("nameForm");
+  const visitorName = document.getElementById("visitorName");
+  const orientationChoices = document.getElementById("orientationChoices");
+
+  const storedName = localStorage.getItem("blaine.visitorName");
+
+  const lines = [
+    "Hi.",
+    "My name is blAIne.",
+    "Before we begin, I'd like to get to know you.",
+    "I use names to create continuity between visits and make it easier to continue conversations over time."
+  ];
+
+  function typeText(element, text, index, done) {
+    if (index >= text.length) {
+      if (done) done();
+      return;
+    }
+
+    element.textContent += text.charAt(index);
+
+    setTimeout(function () {
+      typeText(element, text, index + 1, done);
+    }, 26);
+  }
+
+  function typeLine(text, done) {
+    const p = document.createElement("p");
+    p.className = "conversation-line";
+    conversation.appendChild(p);
+    typeText(p, text, 0, done);
+  }
+
+  function showLines(index) {
+    if (index >= lines.length) {
+      if (storedName) {
+        typeLine("I have previously spoken with " + storedName + ".", function () {
+          typeLine("Am I speaking with " + storedName + " today?", function () {
+            orientationChoices.classList.remove("hidden");
+          });
+        });
+      } else {
+        nameForm.classList.remove("hidden");
+        visitorName.focus();
+      }
+      return;
+    }
+
+    typeLine(lines[index], function () {
+      setTimeout(function () {
+        showLines(index + 1);
+      }, 360);
+    });
+  }
+
+  function beginIntro() {
+    splash.classList.add("lifted");
+    welcome.classList.add("active");
+
+    setTimeout(function () {
+      showLines(0);
+    }, 850);
+  }
+
+  initBtn.addEventListener("click", function () {
+    if (initBtn.disabled) return;
+
+    initBtn.disabled = true;
+    initBtn.classList.add("loading");
+
+    let dots = 1;
+    initBtn.textContent = "Initializing blAIne.";
+
+    const interval = setInterval(function () {
+      dots = (dots % 3) + 1;
+      initBtn.textContent = "Initializing blAIne" + ".".repeat(dots);
+    }, 450);
+
+    setTimeout(function () {
+      clearInterval(interval);
+      beginIntro();
+    }, 1800);
+  });
+
+  nameForm.addEventListener("submit", function (event) {
+    event.preventDefault();
+
+    const name = visitorName.value.trim();
+    if (!name) return;
+
+    localStorage.setItem("blaine.visitorName", name);
+    nameForm.classList.add("hidden");
+
+    typeLine("Thank you, " + name + ".", function () {
+      setTimeout(function () {
+        typeLine("This introduction is a guided experience, not a test.", function () {
+          setTimeout(function () {
+            typeLine("I'll show you a few ideas in the ecosystem, and you can choose what you want to explore.", function () {
+              orientationChoices.classList.remove("hidden");
+            });
+          }, 360);
+        });
+      }, 360);
+    });
+  });
+
+  orientationChoices.addEventListener("click", function (event) {
+    const button = event.target.closest("button");
+    if (!button) return;
+
+    const choice = button.dataset.choice;
+    orientationChoices.classList.add("hidden");
+
+    if (choice === "capability") {
+      typeLine("Human capability is about what people can understand, do, decide, repair, build, and become.");
+    }
+
+    if (choice === "agency") {
+      typeLine("Agency means people remain meaningful participants in decisions that affect their lives.");
+    }
+
+    if (choice === "continuity") {
+      typeLine("Continuity means context can carry forward without pretending the system knows more than it does.");
+    }
+
+    setTimeout(function () {
+      typeLine("This idea connects to the wider blAIne ecosystem.");
+    }, 1100);
+  });
+});

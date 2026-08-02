@@ -1,0 +1,408 @@
+window.addEventListener("DOMContentLoaded", function () {
+  const initBtn = document.getElementById("initBtn");
+  const splash = document.getElementById("splash");
+  const welcome = document.getElementById("welcome");
+  const conversation = document.getElementById("conversation");
+  const systemLine = document.querySelector(".system-line");
+  const nameForm = document.getElementById("nameForm");
+  const visitorName = document.getElementById("visitorName");
+  const orientationChoices = document.getElementById("orientationChoices");
+  const resetBtn = document.getElementById("resetBtn");
+
+  let tourIndex = 0;
+
+  const storedName = localStorage.getItem("blaine.visitorName");
+
+  const introLines = [
+    "Hi.",
+    "My name is blAIne.",
+    "Before we begin, I'd like to get oriented with you.",
+    "I can remember basic preferences in this browser so future visits can pick up more naturally."
+  ];
+
+  const tourNodes = [
+    {
+      title: "Who is Blaine?",
+      beginner: "Blaine is the person building this ecosystem. The work starts from real problems he is trying to understand, organize, and solve.",
+      intermediate: "Blaine is an independent builder and researcher creating a connected ecosystem of AI projects, infrastructure, and human-centered systems.",
+      advanced: "Blaine is developing a personal research and engineering ecosystem around governance, diagnostics, knowledge systems, accessibility, and human capability.",
+      expert: "Blaine is the originating human operator behind a domain-oriented AI ecosystem focused on orchestration, governance, continuity, validation, and human-AI collaboration."
+    },
+    {
+      title: "What is blAIne?",
+      beginner: "blAIne is the larger system that connects the ideas, projects, tools, and research shown here.",
+      intermediate: "blAIne is an ecosystem of projects, research, infrastructure, and specialized AI systems that work together.",
+      advanced: "blAIne is an orchestration ecosystem built around specialized domains, knowledge retrieval, governance, and human-AI collaboration.",
+      expert: "blAIne is a domain-oriented orchestration architecture coordinating specialized systems, retrieval infrastructure, governance frameworks, and human participation."
+    },
+    {
+      title: "Hardware vs Orchestrator",
+      beginner: "Some parts of blAIne are physical machines. Other parts are the systems that coordinate what those machines and tools do.",
+      intermediate: "The hardware provides compute and storage. The orchestrator decides how different tools, models, and knowledge systems work together.",
+      advanced: "blAIne separates physical infrastructure from orchestration logic so compute, storage, models, and workflows can evolve independently.",
+      expert: "The hardware layer supplies local compute and storage capacity; the orchestration layer coordinates model routing, domain context, governance constraints, and task execution."
+    },
+    {
+      title: "Specialization",
+      beginner: "No one system should try to be good at everything. Different parts of blAIne can become good at different jobs.",
+      intermediate: "Specialization lets different systems focus on different tasks, domains, or kinds of knowledge.",
+      advanced: "Specialized systems reduce overload by focusing capability, context, and behavior around specific domains or workflows.",
+      expert: "Specialization partitions capability across bounded domains to reduce context contamination, improve task fit, and support governed orchestration."
+    },
+    {
+      title: "Domains",
+      beginner: "A domain is an area of knowledge or work. Each domain can have its own information, tools, and rules.",
+      intermediate: "Domains organize the ecosystem into focused areas like projects, research, diagnostics, accessibility, or governance.",
+      advanced: "Domains provide structured boundaries for knowledge, retrieval, tools, models, policies, and evaluation.",
+      expert: "Domains act as governed capability partitions containing scoped knowledge, retrieval sets, task affordances, policy constraints, and specialized operational context."
+    },
+    {
+      title: "Retrieval and Training",
+      beginner: "Some things an AI learns during training. Other things it looks up when needed.",
+      intermediate: "Training shapes what a model can do. Retrieval gives it relevant information at the moment it needs it.",
+      advanced: "Training builds general capability. Retrieval augments that capability with current or domain-specific context.",
+      expert: "Model weights encode learned behavior; retrieval injects dynamic, source-bound context at inference time without requiring the model to memorize everything."
+    },
+    {
+      title: "Specialization Orchestration",
+      beginner: "The goal is not just many specialized parts. The goal is helping those parts work together.",
+      intermediate: "blAIne coordinates specialized systems so the right tool, knowledge, or domain can support the right task.",
+      advanced: "Specialization orchestration connects domain systems, retrieval, models, governance, and workflows into a coordinated environment.",
+      expert: "Specialization orchestration routes tasks through governed domain capabilities, coordinating retrieval, model behavior, validation, and human participation across the ecosystem."
+    }
+  ];
+
+  const ecosystemAreas = [
+    "Projects",
+    "Research",
+    "Domains",
+    "Architecture",
+    "Hardware"
+  ];
+
+  function getUnderstandingLevel() {
+    return localStorage.getItem("blaine.understandingLevel") || "intermediate";
+  }
+
+  function typeText(element, text, index, done) {
+    if (index >= text.length) {
+      if (done) done();
+      return;
+    }
+
+    element.textContent += text.charAt(index);
+
+    setTimeout(function () {
+      typeText(element, text, index + 1, done);
+    }, 26);
+  }
+
+  function typeLine(text, done) {
+    const p = document.createElement("p");
+    p.className = "conversation-line";
+    conversation.appendChild(p);
+    typeText(p, text, 0, done);
+  }
+
+  function clearChoices() {
+    orientationChoices.innerHTML = "";
+    orientationChoices.classList.add("hidden");
+  }
+
+  function showChoices(choices) {
+    clearChoices();
+
+    choices.forEach(function (choice) {
+      const button = document.createElement("button");
+      button.type = "button";
+      button.dataset.choice = choice.value;
+      button.textContent = choice.label;
+      orientationChoices.appendChild(button);
+    });
+
+    orientationChoices.classList.remove("hidden");
+  }
+
+  function fadeConversationThen(callback) {
+    setTimeout(function () {
+      conversation.classList.add("fading-out");
+      orientationChoices.classList.add("fading-out");
+
+      setTimeout(function () {
+        conversation.innerHTML = "";
+        conversation.classList.remove("fading-out");
+        orientationChoices.classList.remove("fading-out");
+        clearChoices();
+
+        if (callback) callback();
+      }, 900);
+    }, 5000);
+  }
+
+  function askUnderstandingLevel() {
+    typeLine("How would you like information presented?", function () {
+      showChoices([
+        { value: "level:beginner", label: "Beginner" },
+        { value: "level:intermediate", label: "Intermediate" },
+        { value: "level:advanced", label: "Advanced" },
+        { value: "level:expert", label: "Expert" }
+      ]);
+    });
+  }
+
+  function askTone() {
+    typeLine("What communication tone should I use?", function () {
+      showChoices([
+        { value: "tone:professional", label: "Professional" },
+        { value: "tone:conversational", label: "Conversational" },
+        { value: "tone:direct", label: "Direct" },
+        { value: "tone:technical", label: "Technical" },
+        { value: "tone:playful", label: "Playful" }
+      ]);
+    });
+  }
+
+  function showOrientationStart() {
+    typeLine("Good. Before opening the ecosystem, I need to know how to explain it.", function () {
+      setTimeout(function () {
+        askUnderstandingLevel();
+      }, 360);
+    });
+  }
+
+  function showTourNode() {
+    const level = getUnderstandingLevel();
+    const node = tourNodes[tourIndex];
+
+    conversation.innerHTML = "";
+
+    const card = document.createElement("div");
+    card.className = "tour-card";
+
+    const status = document.createElement("p");
+    status.className = "tour-status";
+    status.textContent = "Orientation system " + String(tourIndex + 1).padStart(2, "0") + " / " + String(tourNodes.length).padStart(2, "0");
+
+    const title = document.createElement("h2");
+    title.className = "tour-title";
+    title.textContent = node.title;
+
+    const body = document.createElement("p");
+    body.className = "tour-body";
+
+    card.appendChild(status);
+    card.appendChild(title);
+    card.appendChild(body);
+    conversation.appendChild(card);
+
+    typeText(body, node[level], 0, function () {
+      showChoices([
+        {
+          value: tourIndex >= tourNodes.length - 1 ? "tour:complete" : "tour:next",
+          label: tourIndex >= tourNodes.length - 1 ? "Unlock Ecosystem" : "Continue"
+        }
+      ]);
+    });
+  }
+
+  function startGuidedTour() {
+    tourIndex = 0;
+    conversation.innerHTML = "";
+
+    typeLine("Initializing guided orientation.", function () {
+      fadeConversationThen(function () {
+        showTourNode();
+      });
+    });
+  }
+
+  function showEcosystemUnlock() {
+    conversation.innerHTML = "";
+    clearChoices();
+
+    const panel = document.createElement("div");
+    panel.className = "ecosystem-panel";
+
+    const heading = document.createElement("p");
+    heading.className = "tour-status";
+    heading.textContent = "ECOSYSTEM ACCESS UNLOCKED";
+
+    panel.appendChild(heading);
+    conversation.appendChild(panel);
+
+    ecosystemAreas.forEach(function (area, index) {
+      setTimeout(function () {
+        const row = document.createElement("button");
+        row.type = "button";
+        row.className = "system-row";
+        row.dataset.area = area.toLowerCase();
+        row.innerHTML = "<span>" + area + "</span><span>ONLINE</span>";
+        panel.appendChild(row);
+      }, 420 * (index + 1));
+    });
+  }
+
+  function showIntroLines(index) {
+    if (index >= introLines.length) {
+      if (storedName) {
+        typeLine("I have previously spoken with " + storedName + ".", function () {
+          typeLine("Am I speaking with " + storedName + " today?", function () {
+            showChoices([
+              { value: "identity:yes", label: "Yes" },
+              { value: "identity:no", label: "No" },
+              { value: "identity:reset", label: "Forget This Name" }
+            ]);
+          });
+        });
+      } else {
+        nameForm.classList.remove("hidden");
+        visitorName.focus();
+      }
+      return;
+    }
+
+    typeLine(introLines[index], function () {
+      setTimeout(function () {
+        showIntroLines(index + 1);
+      }, 360);
+    });
+  }
+
+  function beginIntro() {
+    splash.classList.add("lifted");
+    welcome.classList.add("active");
+
+    setTimeout(function () {
+      if (systemLine) {
+        systemLine.classList.add("fading-out");
+
+        setTimeout(function () {
+          systemLine.classList.add("hidden");
+        }, 900);
+      }
+    }, 2200);
+
+    setTimeout(function () {
+      showIntroLines(0);
+    }, 850);
+  }
+
+  resetBtn.addEventListener("click", function () {
+    Object.keys(localStorage).forEach(function (key) {
+      if (key.startsWith("blaine.")) {
+        localStorage.removeItem(key);
+      }
+    });
+
+    sessionStorage.clear();
+
+    document.cookie.split(";").forEach(function (cookie) {
+      document.cookie = cookie
+        .replace(/^ +/, "")
+        .replace(/=.*/, "=;expires=" + new Date(0).toUTCString() + ";path=/");
+    });
+
+    window.location.href = window.location.pathname + "?reset=" + Date.now();
+  });
+
+  initBtn.addEventListener("click", function () {
+    if (initBtn.disabled) return;
+
+    initBtn.disabled = true;
+    initBtn.classList.add("loading");
+
+    let dots = 1;
+    initBtn.textContent = "Initializing blAIne.";
+
+    const interval = setInterval(function () {
+      dots = (dots % 3) + 1;
+      initBtn.textContent = "Initializing blAIne" + ".".repeat(dots);
+    }, 450);
+
+    setTimeout(function () {
+      clearInterval(interval);
+      beginIntro();
+    }, 1800);
+  });
+
+  nameForm.addEventListener("submit", function (event) {
+    event.preventDefault();
+
+    const name = visitorName.value.trim();
+    if (!name) return;
+
+    localStorage.setItem("blaine.visitorName", name);
+    nameForm.classList.add("hidden");
+
+    typeLine("Thank you, " + name + ".", function () {
+      setTimeout(function () {
+        showOrientationStart();
+      }, 360);
+    });
+  });
+
+  orientationChoices.addEventListener("click", function (event) {
+    const button = event.target.closest("button");
+    if (!button) return;
+
+    const choice = button.dataset.choice;
+    clearChoices();
+
+    if (choice === "identity:yes") {
+      showOrientationStart();
+      return;
+    }
+
+    if (choice === "identity:no") {
+      localStorage.removeItem("blaine.visitorName");
+      typeLine("Understood. I won't assume that identity.", function () {
+        nameForm.classList.remove("hidden");
+        visitorName.focus();
+      });
+      return;
+    }
+
+    if (choice === "identity:reset") {
+      localStorage.removeItem("blaine.visitorName");
+      typeLine("Remembered name removed for this browser.", function () {
+        nameForm.classList.remove("hidden");
+        visitorName.focus();
+      });
+      return;
+    }
+
+    if (choice.startsWith("level:")) {
+      const level = choice.replace("level:", "");
+      localStorage.setItem("blaine.understandingLevel", level);
+      typeLine("I'll present information at the " + level + " level.", function () {
+        setTimeout(function () {
+          askTone();
+        }, 360);
+      });
+      return;
+    }
+
+    if (choice.startsWith("tone:")) {
+      const tone = choice.replace("tone:", "");
+      localStorage.setItem("blaine.tone", tone);
+      typeLine("I'll use a " + tone + " tone.", function () {
+        fadeConversationThen(function () {
+          startGuidedTour();
+        });
+      });
+      return;
+    }
+
+    if (choice === "tour:next") {
+      tourIndex += 1;
+      showTourNode();
+      return;
+    }
+
+    if (choice === "tour:complete") {
+      fadeConversationThen(function () {
+        showEcosystemUnlock();
+      });
+    }
+  });
+});

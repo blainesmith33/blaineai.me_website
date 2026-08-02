@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>blAIne Prototype v0</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="shell">
+    <section id="splash" class="screen active">
+      <h1 class="logo">bl<span>AI</span>ne</h1>
+      <button id="initBtn" class="init-btn" type="button">Initialize blAIne</button>
+      <p class="values">Transparency, Honesty, Agency</p>
+    </section>
+
+    <section id="welcome" class="screen">
+      <p class="system-line">blAIne initialized</p>
+
+      <div id="conversation" class="conversation" aria-live="polite"></div>
+
+      <form id="nameForm" class="name-form hidden">
+        <label for="visitorName">What should I call you?</label>
+        <div class="name-row">
+          <input id="visitorName" name="visitorName" type="text" autocomplete="name">
+          <button type="submit">Continue</button>
+        </div>
+      </form>
+
+      <div id="orientationChoices" class="choice-grid hidden"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
