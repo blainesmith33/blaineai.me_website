@@ -100,21 +100,24 @@
                 <h3>Designed and documented</h3>
                 <p>
                   The charter describes evidence authority, preservation of raw material, human
-                  review, and a preference for recording unknowns rather than guessing.
+                  review, and a preference for recording unknowns rather than guessing. The
+                  repository also contains 15 processed conversation lifecycle artifact chains,
+                  nine documented governance findings, and a validator for schemas and lineage.
                 </p>
                 <h3>Implemented or tested</h3>
                 <p>
-                  The repository README reports a working Chat Sorter workflow for handling
-                  records through their lifecycle and checking them. I have not run its tests or
-                  independently verified that reported implementation for this website.
+                  The updated README reports a working Chat Sorter lifecycle workflow, validation tooling,
+                  and a historical single-conversation pilot. These are repository-reported
+                  results; aggregate validation across all 15 chains has not been independently
+                  reproduced for this website.
                 </p>
                 <h3>Limits and unfinished work</h3>
                 <p>
-                  The reviewed README does not establish the broader goals—durable project
-                  knowledge, automated ingestion, interface, ecosystem mapping, or production
-                  retrieval—as completed.
+                  The broader knowledge infrastructure, automated ingestion, interface, ecosystem mapping,
+                  and production retrieval remain unfinished. The 15-chain corpus is evidence of
+                  processed lifecycle artifacts, not proof that the complete KGI platform exists.
                 </p>
-                <p class="source-note"><strong>Evidence source:</strong> KGI repository README and project charter. Public document links are pending confirmation.</p>
+                <p class="source-note"><strong>Evidence source:</strong> <a href="https://github.com/blainesmith33/knowledge-governance-infrastructure">KGI repository README and project charter</a>.</p>
               </div>
             </div>
           </article>
@@ -125,7 +128,7 @@
                 <p class="section-label">Evidence and knowledge continuity / CICS</p>
                 <h2 id="cics-title">Chat Intelligence and Continuity System</h2>
               </div>
-              <p class="maturity-label">README reports operational retrieval pipelines · limits remain</p>
+              <p class="maturity-label">Reconstruction foundation · historical retrieval prototypes</p>
             </header>
             <div class="project-profile-body">
               <div class="project-overview">
@@ -146,30 +149,33 @@
                 </p>
                 <h3>How it relates to blAIne</h3>
                 <p>
-                  CICS explores retrieval and continuity. The available sources do not establish
-                  that it is a KGI component or part of a shared deployed platform.
+                  CICS explores conversation intelligence and continuity. A separate Shared RAG
+                  repository now documents the intended home for reusable retrieval mechanics.
+                  This is a target architecture, not an integrated runtime or deployed dependency.
                 </p>
               </div>
               <div class="project-evidence">
                 <h3>Designed and documented</h3>
                 <p>
-                  The README describes bringing chat archives into the system, organizing their
-                  contents for search, retrieving relevant material, and recording its source.
-                  Interpretation and governance are described as longer-term work.
+                  The current repository documents reconstruction and implementation foundations,
+                  including strict configuration, provenance and identity foundations, record
+                  schemas, and focused unit tests. Earlier retrieval pipelines and metrics belong
+                  to historical prototype evidence and should not be treated as a current integrated baseline.
                 </p>
                 <h3>Implemented or tested</h3>
                 <p>
-                  The README reports indexing, retrieval, and provenance pipelines as operational
-                  and includes historical metrics. Those metrics and current behavior have not
-                  been reproduced for this website.
+                  The repository contains a partial implementation foundation. Historical work
+                  includes retrieval prototypes and pipeline metrics, but a reproducible,
+                  integrated ingestion, indexing, retrieval, continuity-analysis, and governed
+                  artifact workflow is not established by the current repository.
                 </p>
                 <h3>Limits and unfinished work</h3>
                 <p>
-                  Authoritative interpretation and governance remain incomplete. The README also
-                  identifies repository-source reconciliation and reproducibility as unresolved.
-                  Retrieval does not by itself establish that an interpretation is correct.
+                  Repository-source reconciliation, reproducibility, and the integrated
+                  end-to-end workflow remain unresolved. Retrieval does not by itself establish
+                  that an interpretation is correct.
                 </p>
-                <p class="source-note"><strong>Evidence source:</strong> CICS repository README. Public document link is pending confirmation.</p>
+                <p class="source-note"><strong>Evidence source:</strong> <a href="https://github.com/blainesmith33/chat_intelligence_and_continuity_system">CICS repository README</a>.</p>
               </div>
             </div>
           </article>
@@ -177,18 +183,18 @@
           <article id="engineering-rag-corpus" class="project-profile" aria-labelledby="rag-title">
             <header class="project-profile-header">
               <div>
-                <p class="section-label">Evidence and knowledge continuity / research pilot</p>
+                <p class="section-label">Evidence and knowledge continuity / bounded prototype</p>
                 <h2 id="rag-title">Engineering RAG Corpus</h2>
               </div>
-              <p class="maturity-label">Bounded research pilots · not a production corpus</p>
+              <p class="maturity-label">Source-specific prototype and evaluation · not production</p>
             </header>
             <div class="project-profile-body">
               <div class="project-overview">
                 <h3>What it is</h3>
                 <p>
-                  A research project testing limited ways to prepare engineering sources for
-                  search-based AI systems and assess when a system should say that its sources do
-                  not provide enough support for an answer.
+                  A bounded Python implementation focused on the official AzerothCore Wiki,
+                  exploring deterministic source preparation, retrieval, and whether retrieved
+                  evidence is sufficient to support an answer.
                 </p>
                 <h3>Problem and purpose</h3>
                 <p>
@@ -212,23 +218,79 @@
               <div class="project-evidence">
                 <h3>Designed and documented</h3>
                 <p>
-                  The README describes inventories of selected sources and two bounded pilots:
-                  cleaning source documents and deciding how to divide them into searchable
-                  passages; and testing when the system should decline to answer from the
-                  available material.
+                  The repository documents source normalization and chunking, retrieval, and
+                  evidence-sufficiency evaluation. One abstention evaluation includes 64 manually
+                  reviewed questions. The code, fixtures, configuration, schemas, reports, and
+                  tests provide a concrete bounded implementation record.
                 </p>
                 <h3>Implemented or tested</h3>
                 <p>
-                  The repository documents pilot work. The reviewed README does not establish a
-                  production search index or complete process for importing sources; no pilot was
-                  rerun for this website.
+                  The README documents implementation and evaluation work, but the full-source
+                  ingestion gate has not passed. External source data and experiment artifacts
+                  were unavailable during the README review, and current end-to-end reproducibility
+                  has not been verified for this website.
                 </p>
                 <h3>Limits and unfinished work</h3>
                 <p>
-                  Pilot results and thresholds are specific to their scope. They should not be
-                  generalized into production performance claims.
+                  Results and thresholds are specific to the bounded source and evaluation scope.
+                  They should not be generalized into production performance claims.
                 </p>
-                <p class="source-note"><strong>Evidence source:</strong> Engineering RAG Corpus repository README. Public document link is pending confirmation.</p>
+                <p class="source-note"><strong>Evidence source:</strong> <a href="https://github.com/blainesmith33/engineering-rag-corpus">Engineering RAG Corpus repository README</a>.</p>
+              </div>
+            </div>
+          </article>
+
+          <article id="shared-rag" class="project-profile" aria-labelledby="shared-rag-title">
+            <header class="project-profile-header">
+              <div>
+                <p class="section-label">Evidence and knowledge continuity / shared architecture</p>
+                <h2 id="shared-rag-title">Retrieval Augmented Generation System</h2>
+              </div>
+              <p class="maturity-label">Architecture and reconstruction documentation · implementation not present</p>
+            </header>
+            <div class="project-profile-body">
+              <div class="project-overview">
+                <h3>What it is</h3>
+                <p>
+                  Shared RAG defines the intended home for reusable retrieval infrastructure that
+                  can support projects such as CICS and Engineering RAG Corpus. Its proposed scope
+                  includes source and corpus manifests, normalization interfaces, chunking,
+                  embeddings, vector-store adapters, retrieval contracts, integrity checks, and
+                  evaluation infrastructure.
+                </p>
+                <h3>Problem and purpose</h3>
+                <p>
+                  Reusable retrieval mechanics can become duplicated or entangled with the
+                  domain-specific meaning and policies of individual projects. Shared RAG documents
+                  a boundary between common retrieval infrastructure and the responsibilities
+                  that should remain with each consuming project.
+                </p>
+                <h3>How it relates to blAIne</h3>
+                <p>
+                  CICS is intended to retain conversation semantics, identity, and continuity;
+                  Engineering RAG retains engineering-source authority, normalization, and
+                  evaluation policy. Shared RAG is intended to own generic retrieval mechanics.
+                  This is a target dependency relationship, not a completed integration.
+                </p>
+              </div>
+              <div class="project-evidence">
+                <h3>Designed and documented</h3>
+                <p>
+                  The repository records the ownership boundary, donor lineage, and reconstruction
+                  decisions for retrieval work previously associated with CICS and Engineering RAG.
+                </p>
+                <h3>Implemented or tested</h3>
+                <p>
+                  The current repository contains its README and reconstruction documents. It does
+                  not contain the shared RAG engine, adapters, or an automated test suite.
+                </p>
+                <h3>Limits and unfinished work</h3>
+                <p>
+                  Component-level inventory, migration, stable interfaces, reproducible builds,
+                  and tests remain future work. Historical code and runtime data in other
+                  repositories are potential donors, not capabilities implemented here.
+                </p>
+                <p class="source-note"><strong>Evidence source:</strong> <a href="https://github.com/blainesmith33/retrieval_augmented_generation_system">Shared RAG repository README and reconstruction documents</a>.</p>
               </div>
             </div>
           </article>
@@ -239,14 +301,15 @@
                 <p class="section-label">Bounded AI assistance / PEIS</p>
                 <h2 id="peis-title">Personal Engineering Intelligence System</h2>
               </div>
-              <p class="maturity-label">Functional-core prototype reported · full system incomplete</p>
+              <p class="maturity-label">Substantial partial implementation · integrated workflow incomplete</p>
             </header>
             <div class="project-profile-body">
               <div class="project-overview">
                 <h3>What it is</h3>
                 <p>
-                  PEIS explores a governed workflow that connects an engineering objective to a
-                  plan, checks, a limited authorized action, and a recorded result.
+                  PEIS is developing a governed engineering environment spanning deterministic
+                  control-plane records, runtime orchestration, capability execution, model-assisted
+                  planning, and an API gateway. These components are not yet one verified end-to-end workflow.
                 </p>
                 <h3>Problem and purpose</h3>
                 <p>
@@ -268,23 +331,25 @@
               <div class="project-evidence">
                 <h3>Designed and documented</h3>
                 <p>
-                  The README describes a narrow working core that moves from objective to plan,
-                  checks the plan, runs an action from a defined list, and saves a consistent
-                  record of the result.
+                  The repository contains several substantial implementation paths: deterministic
+                  control and planning records, typed runtime orchestration, a PlanRecord-driven
+                  capability executor and CLI, model-assisted planning, and a FastAPI gateway with
+                  local Ollama and OpenAI adapters.
                 </p>
                 <h3>Implemented or tested</h3>
                 <p>
-                  The README reports a working core prototype and a checkpoint. The scope and
-                  underlying evidence for that checkpoint need confirmation, so it is not
-                  presented here as a verified test result.
+                  A historical integrated-core checkpoint records 149 of 149 automated tests
+                  passing. That result is historical and was not rerun for this website. Current
+                  implementation evidence should be distinguished from that earlier checkpoint.
                 </p>
                 <h3>Limits and unfinished work</h3>
                 <p>
-                  The README says the full PEIS system is incomplete, including approval and
-                  stop controls across the complete runtime and the everyday user experience. A
-                  narrow checkpoint does not establish that the full system is complete.
+                  The components are not yet connected into one verified request-to-plan-to-
+                  authorized-execution workflow. A capability-registry mismatch currently blocks
+                  planning validation; planning and gateway test coverage is incomplete, and the
+                  approval, stop-artifact, and execution-configuration lifecycle remains unfinished.
                 </p>
-                <p class="source-note"><strong>Evidence source:</strong> PEIS repository README, including its stated KGI relationship. Public document link is pending confirmation.</p>
+                <p class="source-note"><strong>Evidence source:</strong> PEIS repository README, including its stated KGI relationship. Repository is private; implementation claims are based on its documented state.</p>
               </div>
             </div>
           </article>
@@ -295,14 +360,15 @@
                 <p class="section-label">Human-authorized systems / DAIDP</p>
                 <h2 id="daidp-title">Deterministic AI Infrastructure Diagnostics Platform</h2>
               </div>
-              <p class="maturity-label maturity-specification">Normative safety specification · implementation not established</p>
+              <p class="maturity-label">Implemented prototype · re-baselining and validation outstanding</p>
             </header>
             <div class="project-profile-body">
               <div class="project-overview">
                 <h3>What it is</h3>
                 <p>
-                  DAIDP includes an authoritative safety constitution for an AI Diagnostician:
-                  requirements for how diagnostic AI should be constrained and authorized.
+                  DAIDP is a local-first diagnostic and controlled-execution project. It combines
+                  diagnostic collection and model-assisted interpretation with registered
+                  capabilities, policy checks, explicit human approval, and recorded outcomes.
                 </p>
                 <h3>Problem and purpose</h3>
                 <p>
@@ -318,9 +384,9 @@
                 </p>
                 <h3>How it relates to blAIne</h3>
                 <p>
-                  DAIDP documents the human-authority and bounded-capability direction in a
-                  specific diagnostic context. The specification is not evidence that a diagnostic
-                  system has been deployed.
+                  DAIDP is a distinct diagnostic workstream within the UMB Governance Stack. Its
+                  safety specifications and implementation are related, but it is not evidence of
+                  a completed or deployed diagnostic platform.
                 </p>
               </div>
               <div class="project-evidence">
@@ -332,15 +398,19 @@
                 </p>
                 <h3>Implemented or tested</h3>
                 <p>
-                  The evidence reviewed for this page establishes a normative specification. It
-                  does not establish an implemented, tested, audited, or deployed DAIDP system.
+                  The repository contains diagnostic and analysis entrypoints, capability
+                  definitions and resolvers, approval and policy-gating code, execution records,
+                  run-artifact schemas, and a vendored local inference runtime. Historical run
+                  records demonstrate captured operational traces, not a current reproducible baseline.
                 </p>
                 <h3>Limits and unfinished work</h3>
                 <p>
-                  Requirements describe what a system must do; they do not demonstrate that an
-                  implementation satisfies those requirements.
+                  The project is an implemented but incompletely re-baselined prototype. The
+                  local model invocation path and remote execution need re-verification; benchmark
+                  materials are not a demonstrated reproducible test suite, and no current test
+                  suite was run for this website.
                 </p>
-                <p class="source-note"><strong>Evidence source:</strong> AI Diagnostician Safety, Capabilities &amp; Approval Constitution. Public document link is pending confirmation.</p>
+                <p class="source-note"><strong>Evidence source:</strong> <a href="https://github.com/blainesmith33/umb-governance-stack/tree/main/deterministic-ai-infrastructure-diagnostics-platform">DAIDP project README and safety constitution</a>. DAIDP is nested within the private UMB Governance Stack repository.</p>
               </div>
             </div>
           </article>
