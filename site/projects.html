@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      name="description"
+      content="Read about blAIne-related projects, their purposes, documented evidence, development status, and limitations."
+    >
+    <meta name="theme-color" content="#05080c">
+    <title>Projects — blAIne</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body class="content-page projects-page">
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <header class="site-header" data-site-header>
+      <div class="header-inner">
+        <a class="wordmark" href="index.html" aria-label="blAIne opening">bl<span>AI</span>ne</a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" data-nav-toggle>
+          <span class="nav-toggle-label">Menu</span>
+          <span class="nav-toggle-icon" aria-hidden="true"><span></span><span></span></span>
+        </button>
+        <nav id="primary-navigation" class="primary-navigation" aria-label="Primary" data-navigation>
+          <a href="introduction.html">Introduction</a>
+          <a href="introduction.html#orchestration">Multi-model orchestration</a>
+          <a href="introduction.html#values">Foundations</a>
+          <a href="projects.html" aria-current="page">Projects</a>
+          <a href="introduction.html#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="hero projects-hero" aria-labelledby="projects-title">
+        <div class="section-shell projects-hero-layout">
+          <div>
+            <p class="arrival-state">PROJECTS / CURRENT SCOPE</p>
+            <h1 id="projects-title">Specific work on shared questions.</h1>
+            <p class="hero-summary">
+              These projects examine evidence, knowledge continuity, bounded workflows, and human
+              authority from different angles. They are related through the questions behind
+              blAIne; they are not one completed or deployed platform.
+            </p>
+            <a class="text-link" href="introduction.html">Return to the blAIne introduction <span aria-hidden="true">→</span></a>
+          </div>
+          <aside class="projects-qualification">
+            <p class="section-label">How to read these records</p>
+            <p>
+              “Documented” means the project source describes a design or requirement. “Reported
+              implementation” means a project README says a workflow exists. Neither label means
+              this website independently tested or validated the system.
+            </p>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section project-catalogue" aria-label="Current project records">
+        <div class="section-shell">
+          <p class="project-acronym-note">
+            RAG means retrieval-augmented generation: an AI system searches selected sources to
+            inform a response. It does not by itself make the response authoritative.
+          </p>
+          <article id="kgi" class="project-profile" aria-labelledby="kgi-title">
+            <header class="project-profile-header">
+              <div>
+                <p class="section-label">Evidence and knowledge continuity / KGI</p>
+                <h2 id="kgi-title">Knowledge Governance Infrastructure</h2>
+              </div>
+              <p class="maturity-label">README-reported workflow · not independently verified here</p>
+            </header>
+            <div class="project-profile-body">
+              <div class="project-overview">
+                <h3>What it is</h3>
+                <p>
+                  KGI defines rules for preserving evidence and turning it into project knowledge
+                  that people can review and trace back to its sources. Its charter distinguishes
+                  that governance role from simply searching for information or generating answers.
+                </p>
+                <h3>Problem and purpose</h3>
+                <p>
+                  AI-assisted work can spread across conversations, files, and repositories.
+                  KGI addresses how sources, approvals, and transformations remain visible so
+                  later work can be reviewed rather than reconstructed from memory.
+                </p>
+                <h3>Why I am developing it</h3>
+                <p>
+                  Knowledge is useful only when people can understand where it came from, what
+                  authority it has, and where uncertainty remains.
+                </p>
+                <h3>How it relates to blAIne</h3>
+                <p>
+                  KGI is one project exploring evidence governance and continuity. The PEIS
+                  documentation identifies KGI as a knowledge foundation; that documented link
+                  does not mean the two are one deployed system.
+                </p>
+              </div>
+              <div class="project-evidence">
+                <h3>Designed and documented</h3>
+                <p>
+                  The charter describes evidence authority, preservation of raw material, human
+                  review, and a preference for recording unknowns rather than guessing.
+                </p>
+                <h3>Implemented or tested</h3>
+                <p>
+                  The repository README reports a working Chat Sorter workflow for handling
+                  records through their lifecycle and checking them. I have not run its tests or
+                  independently verified that reported implementation for this website.
+                </p>
+                <h3>Limits and unfinished work</h3>
+                <p>
+                  The reviewed README does not establish the broader goals—durable project
+                  knowledge, automated ingestion, interface, ecosystem mapping, or production
+                  retrieval—as completed.
+                </p>
+                <p class="source-note"><strong>Evidence source:</strong> KGI repository README and project charter. Public document links are pending confirmation.</p>
+              </div>
+            </div>
+          </article>
+
+          <article id="cics" class="project-profile" aria-labelledby="cics-title">
+            <header class="project-profile-header">
+              <div>
+                <p class="section-label">Evidence and knowledge continuity / CICS</p>
+                <h2 id="cics-title">Chat Intelligence and Continuity System</h2>
+              </div>
+              <p class="maturity-label">README reports operational retrieval pipelines · limits remain</p>
+            </header>
+            <div class="project-profile-body">
+              <div class="project-overview">
+                <h3>What it is</h3>
+                <p>
+                  CICS works on bringing chat archive material into searchable, traceable forms so
+                  prior project context can be found and reviewed.
+                </p>
+                <h3>Problem and purpose</h3>
+                <p>
+                  Decisions and useful context can remain buried in long chat histories. CICS
+                  explores ways to retrieve that material while retaining where it came from.
+                </p>
+                <h3>Why I am developing it</h3>
+                <p>
+                  People should be able to return to earlier work without treating a generated
+                  summary or a search result as unquestionable authority.
+                </p>
+                <h3>How it relates to blAIne</h3>
+                <p>
+                  CICS explores retrieval and continuity. The available sources do not establish
+                  that it is a KGI component or part of a shared deployed platform.
+                </p>
+              </div>
+              <div class="project-evidence">
+                <h3>Designed and documented</h3>
+                <p>
+                  The README describes bringing chat archives into the system, organizing their
+                  contents for search, retrieving relevant material, and recording its source.
+                  Interpretation and governance are described as longer-term work.
+                </p>
+                <h3>Implemented or tested</h3>
+                <p>
+                  The README reports indexing, retrieval, and provenance pipelines as operational
+                  and includes historical metrics. Those metrics and current behavior have not
+                  been reproduced for this website.
+                </p>
+                <h3>Limits and unfinished work</h3>
+                <p>
+                  Authoritative interpretation and governance remain incomplete. The README also
+                  identifies repository-source reconciliation and reproducibility as unresolved.
+                  Retrieval does not by itself establish that an interpretation is correct.
+                </p>
+                <p class="source-note"><strong>Evidence source:</strong> CICS repository README. Public document link is pending confirmation.</p>
+              </div>
+            </div>
+          </article>
+
+          <article id="engineering-rag-corpus" class="project-profile" aria-labelledby="rag-title">
+            <header class="project-profile-header">
+              <div>
+                <p class="section-label">Evidence and knowledge continuity / research pilot</p>
+                <h2 id="rag-title">Engineering RAG Corpus</h2>
+              </div>
+              <p class="maturity-label">Bounded research pilots · not a production corpus</p>
+            </header>
+            <div class="project-profile-body">
+              <div class="project-overview">
+                <h3>What it is</h3>
+                <p>
+                  A research project testing limited ways to prepare engineering sources for
+                  search-based AI systems and assess when a system should say that its sources do
+                  not provide enough support for an answer.
+                </p>
+                <h3>Problem and purpose</h3>
+                <p>
+                  Retrieved answers depend on how source material is selected, normalized, and
+                  divided. This work examines those choices in bounded pilots rather than
+                  claiming a complete knowledge service.
+                </p>
+                <h3>Why I am developing it</h3>
+                <p>
+                  Search-based answers depend on which sources are included and how they are
+                  prepared. The pilots make those choices visible and keep results limited to the
+                  material tested.
+                </p>
+                <h3>How it relates to blAIne</h3>
+                <p>
+                  It explores source preparation and retrieval behavior, which are relevant to
+                  evidence-centered AI systems. No implementation dependency on CICS or a shared
+                  runtime was established in the reviewed documentation.
+                </p>
+              </div>
+              <div class="project-evidence">
+                <h3>Designed and documented</h3>
+                <p>
+                  The README describes inventories of selected sources and two bounded pilots:
+                  cleaning source documents and deciding how to divide them into searchable
+                  passages; and testing when the system should decline to answer from the
+                  available material.
+                </p>
+                <h3>Implemented or tested</h3>
+                <p>
+                  The repository documents pilot work. The reviewed README does not establish a
+                  production search index or complete process for importing sources; no pilot was
+                  rerun for this website.
+                </p>
+                <h3>Limits and unfinished work</h3>
+                <p>
+                  Pilot results and thresholds are specific to their scope. They should not be
+                  generalized into production performance claims.
+                </p>
+                <p class="source-note"><strong>Evidence source:</strong> Engineering RAG Corpus repository README. Public document link is pending confirmation.</p>
+              </div>
+            </div>
+          </article>
+
+          <article id="peis" class="project-profile" aria-labelledby="peis-title">
+            <header class="project-profile-header">
+              <div>
+                <p class="section-label">Bounded AI assistance / PEIS</p>
+                <h2 id="peis-title">Personal Engineering Intelligence System</h2>
+              </div>
+              <p class="maturity-label">Functional-core prototype reported · full system incomplete</p>
+            </header>
+            <div class="project-profile-body">
+              <div class="project-overview">
+                <h3>What it is</h3>
+                <p>
+                  PEIS explores a governed workflow that connects an engineering objective to a
+                  plan, checks, a limited authorized action, and a recorded result.
+                </p>
+                <h3>Problem and purpose</h3>
+                <p>
+                  AI-assisted work can produce actions and files without making the path from
+                  intent to result easy to inspect. PEIS explores how those steps can stay
+                  explicit and traceable.
+                </p>
+                <h3>Why I am developing it</h3>
+                <p>
+                  Engineering assistance should help people act deliberately while keeping
+                  authorization and the resulting work reviewable.
+                </p>
+                <h3>How it relates to blAIne</h3>
+                <p>
+                  PEIS is an applied exploration of bounded AI-assisted work. Its README identifies
+                  KGI as a knowledge foundation; the projects remain distinct.
+                </p>
+              </div>
+              <div class="project-evidence">
+                <h3>Designed and documented</h3>
+                <p>
+                  The README describes a narrow working core that moves from objective to plan,
+                  checks the plan, runs an action from a defined list, and saves a consistent
+                  record of the result.
+                </p>
+                <h3>Implemented or tested</h3>
+                <p>
+                  The README reports a working core prototype and a checkpoint. The scope and
+                  underlying evidence for that checkpoint need confirmation, so it is not
+                  presented here as a verified test result.
+                </p>
+                <h3>Limits and unfinished work</h3>
+                <p>
+                  The README says the full PEIS system is incomplete, including approval and
+                  stop controls across the complete runtime and the everyday user experience. A
+                  narrow checkpoint does not establish that the full system is complete.
+                </p>
+                <p class="source-note"><strong>Evidence source:</strong> PEIS repository README, including its stated KGI relationship. Public document link is pending confirmation.</p>
+              </div>
+            </div>
+          </article>
+
+          <article id="daidp" class="project-profile" aria-labelledby="daidp-title">
+            <header class="project-profile-header">
+              <div>
+                <p class="section-label">Human-authorized systems / DAIDP</p>
+                <h2 id="daidp-title">Deterministic AI Infrastructure Diagnostics Platform</h2>
+              </div>
+              <p class="maturity-label maturity-specification">Normative safety specification · implementation not established</p>
+            </header>
+            <div class="project-profile-body">
+              <div class="project-overview">
+                <h3>What it is</h3>
+                <p>
+                  DAIDP includes an authoritative safety constitution for an AI Diagnostician:
+                  requirements for how diagnostic AI should be constrained and authorized.
+                </p>
+                <h3>Problem and purpose</h3>
+                <p>
+                  A diagnostic assistant may have technical access to systems. The specification
+                  addresses how capabilities, authorization, and verification should limit what
+                  it can do.
+                </p>
+                <h3>Why I am developing it</h3>
+                <p>
+                  Infrastructure diagnosis can lead to consequential changes. Requirements for
+                  authority and bounded action should be explicit before such actions are
+                  delegated.
+                </p>
+                <h3>How it relates to blAIne</h3>
+                <p>
+                  DAIDP documents the human-authority and bounded-capability direction in a
+                  specific diagnostic context. The specification is not evidence that a diagnostic
+                  system has been deployed.
+                </p>
+              </div>
+              <div class="project-evidence">
+                <h3>Designed and documented</h3>
+                <p>
+                  The safety constitution requires human authorization before a system changes
+                  state, limits actions to a defined list of capabilities, and calls for explicit
+                  checks before and after an action.
+                </p>
+                <h3>Implemented or tested</h3>
+                <p>
+                  The evidence reviewed for this page establishes a normative specification. It
+                  does not establish an implemented, tested, audited, or deployed DAIDP system.
+                </p>
+                <h3>Limits and unfinished work</h3>
+                <p>
+                  Requirements describe what a system must do; they do not demonstrate that an
+                  implementation satisfies those requirements.
+                </p>
+                <p class="source-note"><strong>Evidence source:</strong> AI Diagnostician Safety, Capabilities &amp; Approval Constitution. Public document link is pending confirmation.</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section projects-contact" aria-labelledby="projects-contact-title">
+        <div class="section-shell projects-contact-inner">
+          <div>
+            <p class="section-label">Continue the conversation</p>
+            <h2 id="projects-contact-title">Questions about a project?</h2>
+            <p>For the initiative's purpose and collaboration context, return to the introduction.</p>
+          </div>
+          <a class="button button-secondary" href="introduction.html#contact">Contact and collaboration</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="section-shell footer-grid">
+        <div>
+          <a class="wordmark footer-wordmark" href="index.html" aria-label="blAIne opening">bl<span>AI</span>ne</a>
+          <p>Human-led exploration of AI-assisted systems.</p>
+        </div>
+        <p class="footer-principle">Transparency · Honesty · Human Agency</p>
+        <div class="footer-meta"><p><a href="introduction.html">What is blAIne?</a></p><p><a href="#main-content">Back to top ↑</a></p></div>
+      </div>
+    </footer>
+  </body>
+</html>
