@@ -1,0 +1,163 @@
+{
+  "async_status": null,
+  "atlas_mode_enabled": null,
+  "blocked_urls": [],
+  "context_scopes": [],
+  "context_truncation_continuation": null,
+  "conversation_id": "6a0ea43e-d090-83e8-82e1-8a5ed20106c4",
+  "conversation_origin": null,
+  "conversation_template_id": "g-p-69c196fc1128819180585f2ebda359a3",
+  "create_time": 1779344471.346241,
+  "current_node": "28995459-18dc-4ed3-ae8a-87106be92a34",
+  "default_model_slug": "gpt-5-5",
+  "disabled_tool_ids": [],
+  "gizmo_id": "g-p-69c196fc1128819180585f2ebda359a3",
+  "gizmo_type": "snorlax",
+  "is_archived": false,
+  "is_do_not_remember": false,
+  "is_read_only": null,
+  "is_starred": null,
+  "is_study_mode": false,
+  "is_temporary_chat": false,
+  "mapping": {
+    "28995459-18dc-4ed3-ae8a-87106be92a34": {
+      "children": [],
+      "id": "28995459-18dc-4ed3-ae8a-87106be92a34",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "assistant"
+        },
+        "channel": "final",
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "Understood.\n\nThis chat is now the official project index for the grant, nonprofit/organizational structure, funding strategy, and institutional viability branch of the broader urlblaineai.mehttps://blaineai.me ecosystem.\n\nCurrent relationship structure as established across project branches:\n\n- **blAIne** = umbrella AI infrastructure ecosystem/project family\n- **translAItor** = accessibility-focused assistive communication system/project under blAIne\n- **Website branch** = public-facing narrative, presentation, credibility, onboarding, documentation\n- **GoFundMe branch** = early-stage public fundraising and workstation acquisition\n- **Grant / Org branch (this chat)** = institutional framing, nonprofit viability, grants, research positioning, governance structure, partnerships, and long-term sustainability\n\nLikely major workstreams for this branch:\n\n1. Organizational Identity\n   - nonprofit vs research organization vs hybrid\n   - mission statement refinement\n   - public-benefit framing\n   - governance philosophy\n   - ethical positioning\n\n2. Grant Viability Analysis\n   - accessibility grants\n   - assistive technology grants\n   - disability communication support\n   - AI-for-accessibility initiatives\n   - rehabilitation technology programs\n   - educational/research grants\n   - open-source/public-good funding\n\n3. Evidence & Credibility Strategy\n   - prototypes\n   - demonstrations\n   - participant stories\n   - evaluation methodology\n   - pilot programs\n   - measurable outcomes\n   - ethical safeguards\n\n4. Institutional Architecture\n   - future nonprofit formation\n   - advisory board concepts\n   - collaborators\n   - research partnerships\n   - university/community integration\n   - fiscal sponsorship possibilities\n\n5. Funding Ladder\n   - personal bootstrap\n   - GoFundMe\n   - donations\n   - grants\n   - sponsorships\n   - research funding\n   - accessibility partnerships\n   - eventual sustainable operational model\n\n6. Narrative Risk Management\n   - avoiding “AI hype startup” framing\n   - avoiding exploitative disability framing\n   - emphasizing participant autonomy\n   - emphasizing assistive augmentation instead of replacement\n   - local-first/privacy-first positioning\n   - human oversight and consent\n\n7. Legal / Compliance Research\n   - nonprofit structures\n   - accessibility/privacy considerations\n   - medical-adjacent risk boundaries\n   - liability considerations\n   - data governance philosophy\n\nAt this stage, the highest-value objective is probably:\ncreating a coherent institutional narrative that connects:\n- translAItor,\n- blAIne,\n- accessibility,\n- local-first AI,\n- ethical governance,\n- and public benefit\n\ninto something grant reviewers, collaborators, donors, and future participants can understand quickly and trust."
+          ]
+        },
+        "create_time": 1779344471.257193,
+        "end_turn": true,
+        "id": "28995459-18dc-4ed3-ae8a-87106be92a34",
+        "metadata": {
+          "can_save": true,
+          "citations": [],
+          "content_references": [
+            {
+              "alt": "[blaineai.me](https://blaineai.me?utm_source=chatgpt.com)",
+              "end_idx": 213,
+              "item": {
+                "attribution": "blaineai.me",
+                "attribution_segments": null,
+                "attributions": null,
+                "hue": null,
+                "pub_date": null,
+                "refs": [],
+                "snippet": null,
+                "supporting_websites": null,
+                "title": "blaineai.me",
+                "url": "https://blaineai.me?utm_source=chatgpt.com"
+              },
+              "layout": null,
+              "logo": null,
+              "matched_text": "urlblaineai.mehttps://blaineai.me",
+              "prefix": null,
+              "prompt_text": "[blaineai.me](https://blaineai.me?utm_source=chatgpt.com)",
+              "refs": [],
+              "safe_urls": [],
+              "start_idx": 176,
+              "title": "blaineai.me",
+              "type": "url"
+            }
+          ],
+          "default_model_slug": "gpt-5-5",
+          "finish_details": {
+            "stop_tokens": [
+              200002
+            ],
+            "type": "stop"
+          },
+          "gizmo_id": "g-p-69c196fc1128819180585f2ebda359a3",
+          "is_complete": true,
+          "message_type": "next",
+          "model_slug": "gpt-5-5",
+          "model_switcher_deny": [],
+          "parent_id": "df559b86-f714-42a1-87fc-39889cf283c9",
+          "request_id": "604b7b0e-9953-4140-bd6a-e779f360f545",
+          "resolved_model_slug": "gpt-5-5",
+          "search_result_groups": [],
+          "turn_exchange_id": "1cdd0620-f734-4847-9e2a-25479934ba56"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": null,
+        "weight": 1
+      },
+      "parent": "3155a3d2-0e01-47bd-a889-9a6f69086e8e"
+    },
+    "3155a3d2-0e01-47bd-a889-9a6f69086e8e": {
+      "children": [
+        "28995459-18dc-4ed3-ae8a-87106be92a34"
+      ],
+      "id": "3155a3d2-0e01-47bd-a889-9a6f69086e8e",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "user"
+        },
+        "channel": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "this is the new Grant / Org official project index for this project"
+          ]
+        },
+        "create_time": 1779344470.953,
+        "end_turn": null,
+        "id": "3155a3d2-0e01-47bd-a889-9a6f69086e8e",
+        "metadata": {
+          "can_save": false,
+          "message_source": null,
+          "request_id": "604b7b0e-9953-4140-bd6a-e779f360f545",
+          "selected_github_repos": [],
+          "selected_sources": [],
+          "serialization_metadata": {
+            "custom_symbol_offsets": []
+          },
+          "turn_exchange_id": "1cdd0620-f734-4847-9e2a-25479934ba56"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": 1779344481.164661,
+        "weight": 1
+      },
+      "parent": "client-created-root"
+    },
+    "client-created-root": {
+      "children": [
+        "3155a3d2-0e01-47bd-a889-9a6f69086e8e"
+      ],
+      "id": "client-created-root",
+      "message": null,
+      "parent": null
+    }
+  },
+  "memory_scope": "global_enabled",
+  "moderation_results": [],
+  "owner": null,
+  "pinned_time": null,
+  "plugin_ids": null,
+  "safe_urls": [
+    "mailto:git@github.com",
+    "https://github.com/openclaw/openclaw",
+    "https://www.statefarm.com",
+    "https://www.progressive.com"
+  ],
+  "sectioned_conversation": null,
+  "sugar_item_id": null,
+  "sugar_item_visible": false,
+  "title": "Grant Org Project Index",
+  "update_time": 1779344482.597746,
+  "voice": null
+}
