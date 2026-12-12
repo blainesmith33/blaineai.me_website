@@ -68,6 +68,12 @@ These are historical recovery records, not implementation claims or blanket appr
 20. [blAIne Ecosystem — LinkedIn Project Description](../../content/social/blaineme_ecosystem_linkedin_project_description_historical.md)  
     Recovers writing block 47291, the standalone description drafted for the blAIne Ecosystem LinkedIn project page.
 
+21. [blAIne Ecosystem — Original Website Project Hand-off](../ecosystem/blaineai_me_project_handoff_v1.md)  
+    Existing Version 1.0 hand-off recovered from the Website Architecture Revelations conversation; it defines blaineai.me as an experience and public interface within the wider ecosystem.
+
+22. [translAItor / blAIne Public Initiative Architecture — Earlier Historical Hand-off](../ecosystem/translaitor_public_initiative_architecture_handoff_historical.md)  
+    Existing earlier hand-off covering the blAIne/translAItor project hierarchy, public positioning, three-phase concept, ethical foundations, and ambiguity clusters. The later continuation hand-off is listed separately as item 11.
+
 ## Verification and limitations
 
 - Each listed artifact was individually fetched after creation; the recovery process confirmed the fetched content matched the authored content.
