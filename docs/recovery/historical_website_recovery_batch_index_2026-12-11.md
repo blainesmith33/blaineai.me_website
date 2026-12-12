@@ -47,10 +47,10 @@ These are historical recovery records, not implementation claims or blanket appr
 13. [PEIS — Multi-Agent Environment Historical Final Hand-off](../hand-offs/peis_multi_agent_environment_historical_final_handoff.md)  
     Recovers the PEIS/Open WebUI orchestration hand-off pasted into the website content-extraction conversation. Its historical JSON-only response contract is explicitly qualified by later user corrections in that same source chat.
 
-14. [CICS — Initial Repository and RAG State Assessment Codex Prompt](../codex/cics_initial_repository_rag_assessment_prompt_historical.md)  
+14. [CICS — Initial Repository and RAG State Assessment Codex Prompt](../research/cics_initial_repository_and_rag_assessment_codex_task_historical.md)  
     Recovers the complete bounded, read-only CICS inspection prompt proposed as a prerequisite to further RAG implementation.
 
-15. [Website Historical Reconstruction Codex Prompt — Incomplete Fragment](../codex/website_historical_reconstruction_codex_prompt_incomplete_fragment.md)  
+15. [Website Historical Reconstruction Codex Prompt — Incomplete Fragment](../research/codex_historical_website_reconstruction_task_partial.md)  
     Preserves a separate website-archive reconstruction prompt that is truncated in both Markdown and raw JSON; it is explicitly not executable as recovered.
 
 16. [Historical Website Conversation Attachment Inventory](historical_chat_attachment_inventory_2026-12-11.md)  
