@@ -44,6 +44,9 @@ These are historical recovery records, not implementation claims or blanket appr
 12. [blAIne Visitor Introduction — Opening Orientation Copy](../../content/orientation/blaineme_visitor_introduction_opening_copy_historical_drafts.md)  
     Recovers four original writing blocks: the initial first-contact and post-name messages, followed by the revised pair that offers optional narration.
 
+13. [PEIS — Multi-Agent Environment Historical Final Hand-off](../hand-offs/peis_multi_agent_environment_historical_final_handoff.md)  
+    Recovers the PEIS/Open WebUI orchestration hand-off pasted into the website content-extraction conversation. Its historical JSON-only response contract is explicitly qualified by later user corrections in that same source chat.
+
 ## Verification and limitations
 
 - Each listed artifact was individually fetched after creation; the recovery process confirmed the fetched content matched the authored content.
