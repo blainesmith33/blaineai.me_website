@@ -91,8 +91,8 @@ The following relevant records do exist in the repository and should not be recr
 - `docs/ecosystem/human_capability_project_handoff_v1.md` — recovers the sibling ecosystem hand-off for the Human Capability Project.
 - `docs/ecosystem/linkedin_project_handoff_v1.md` — recovers the sibling ecosystem hand-off for LinkedIn's discovery and context role.
 - `content/social/blaineme_ecosystem_linkedin_project_description_historical.md` — recovers the separate LinkedIn project-page description writing block 47291.
-- `docs/codex/cics_initial_repository_rag_assessment_prompt_historical.md` — recovers the complete read-only CICS state-assessment prompt proposed as a prerequisite to the website's later CICS-powered historical research.
-- `docs/codex/website_historical_reconstruction_codex_prompt_incomplete_fragment.md` — preserves an incomplete website-archive reconstruction prompt. The original ends mid-path in both Markdown and raw JSON; it must not be executed or silently completed.
+- `docs/research/cics_initial_repository_and_rag_assessment_codex_task_historical.md` — recovers the complete read-only CICS state-assessment prompt proposed as a prerequisite to the website's later CICS-powered historical research.
+- `docs/research/codex_historical_website_reconstruction_task_partial.md` — preserves an incomplete website-archive reconstruction prompt. The original ends mid-path in both Markdown and raw JSON; it must not be executed or silently completed.
 
 ## 7. Recovery rules
 
