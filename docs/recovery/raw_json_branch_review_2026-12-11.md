@@ -52,11 +52,17 @@ These are historical UI refinements. They should not override later, explicitly 
 
 The targeted non-active branches did not reveal another completed hand-off, charter, project profile, or standalone writing-block artifact that was absent from the current recovery set.
 
-## 5. What remains unverified
+## 5. Attachment metadata review
+
+A separate metadata-level inventory was completed for all 20 raw JSON archives. It records 115 attachment references (including one duplicate reference) and identifies historical source files, screenshots, and project documents. See `historical_chat_attachment_inventory_2026-12-11.md`.
+
+This does **not** constitute recovery or semantic review of the attached bytes. In particular, two historical website source-code bundles (nine files total) are referenced by the raw JSON metadata but were not available through the repository or Library surfaces inspected. A bounded code-search pass across all 43 accessible GitHub repositories found no matches for the versioned filenames or `home.html`.
+
+## 6. What remains unverified
 
 - Full semantic inspection of every raw JSON message and alternate content branch.
-- Attachment and multimodal payload recovery.
-- Whether the named private showcase blueprints exist outside this GitHub repository.
+- Actual attachment and multimodal payload recovery; only metadata was inventoried.
+- Whether the named private showcase blueprints exist outside this GitHub repository (intentionally out of scope per user clarification).
 - Whether any historical local-only website artifacts remain on external drives or other repositories.
 
 This report records the raw JSON branch review performed during this recovery session. It does not claim that the entire historical website archive has now been exhaustively reconstructed.
