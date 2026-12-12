@@ -58,7 +58,13 @@ A separate metadata-level inventory was completed for all 20 raw JSON archives. 
 
 This does **not** constitute recovery or semantic review of the attached bytes. In particular, two historical website source-code bundles (nine files total) are referenced by the raw JSON metadata but were not available through the repository or Library surfaces inspected. A bounded code-search pass across all 43 accessible GitHub repositories found no matches for the versioned filenames or `home.html`.
 
-## 6. What remains unverified
+## 6. Full-export scope limitation
+
+The 20 extracted Markdown/raw JSON pairs in this repository are a selected website-related subset, not the user's complete OpenAI export. The `Blaineai.me Project Evolution (1)` conversation explicitly identifies a larger export archive and gives the historically supplied local location as `/run/media/deck/WD5T/data_archive/chat_exports/`. It describes 880 conversations, approximately 64,804 message records, and 349 branch points, but those figures are historical claims in that conversation and were not independently verified here. No local-drive scan was performed.
+
+The next comprehensive reconstruction must search that full archive by content and preserve conversation IDs, timestamps, branch relationships, attachment references, and provenance. It must not rely only on conversation titles. The two private-showcase fundraising blueprints remain excluded by user direction.
+
+## 7. What remains unverified
 
 - Full semantic inspection of every raw JSON message and alternate content branch.
 - Actual attachment and multimodal payload recovery; only metadata was inventoried.
