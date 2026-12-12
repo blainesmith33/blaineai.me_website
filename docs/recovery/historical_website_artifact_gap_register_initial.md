@@ -79,7 +79,9 @@ The following relevant records do exist in the repository and should not be recr
 - `docs/codex/blaineme_repository_audit_and_spatial_reconciliation_prompts_historical.md` — existing historical Codex audit/reconciliation prompts.
 - `docs/hand-offs/website_prototype_v0_orientation_hub_persistent_settings_handoff_historical.md` — recovered in the current continuation; preserves a distinct prototype state with selectable orientation, persistent settings, and separate system/conversation channels.
 - `docs/project-profiles/ai_beast_exosystem_website_content_extraction_historical.md` — recovered from the AI Beast Exosystem extraction; explicitly marked as historical and qualified for later hAiV naming evolution.
-- `docs/hand-offs/translaitor_blaine_public_initiative_architecture_handoff_historical.md` — recovered from a website-project conversation; cross-project hand-off, not a current technical or participant-consent confirmation.
+- `docs/ecosystem/translaitor_public_initiative_architecture_handoff_historical.md` — earlier existing translAItor/blAIne public initiative hand-off.
+- `docs/hand-offs/translaitor_blaine_public_initiative_architecture_handoff_historical.md` — later continuation hand-off recovered from the website-project conversation; cross-project hand-off, not a current technical or participant-consent confirmation.
+- `docs/ecosystem/blaineai_me_project_handoff_v1.md` — existing Version 1.0 website-project hand-off from the Website Architecture Revelations conversation.
 - `content/orientation/blaineme_visitor_introduction_opening_copy_historical_drafts.md` — recovers four original visitor-introduction writing blocks, including the later optional-narration revision.
 - `docs/hand-offs/peis_multi_agent_environment_historical_final_handoff.md` — recovers the PEIS multi-agent/Open WebUI hand-off pasted into a website extraction chat; includes a caution about later corrections in the same source conversation.
 - `docs/ecosystem/buy_me_a_coffee_project_handoff_v1.md` — recovers the sibling ecosystem hand-off for participation and sustainability.
