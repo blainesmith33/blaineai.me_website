@@ -43,6 +43,8 @@ The following relevant records do exist in the repository and should not be recr
 - `docs/implementation/codex_foundation_proof_implementation_directive.md` — records the approved working intellectual and personality mode taxonomies for the foundation proof; these should not be mistaken for a completed site-wide mode implementation.
 - `docs/codex/blaineme_repository_audit_and_spatial_reconciliation_prompts_historical.md` — existing historical Codex audit/reconciliation prompts.
 - `docs/hand-offs/website_prototype_v0_orientation_hub_persistent_settings_handoff_historical.md` — recovered in the current continuation; preserves a distinct prototype state with selectable orientation, persistent settings, and separate system/conversation channels.
+- `docs/project-profiles/ai_beast_exosystem_website_content_extraction_historical.md` — recovered from the AI Beast Exosystem extraction; explicitly marked as historical and qualified for later hAiV naming evolution.
+- `docs/hand-offs/translaitor_blaine_public_initiative_architecture_handoff_historical.md` — recovered from a website-project conversation; cross-project hand-off, not a current technical or participant-consent confirmation.
 
 ## 4. Recovery rules
 
