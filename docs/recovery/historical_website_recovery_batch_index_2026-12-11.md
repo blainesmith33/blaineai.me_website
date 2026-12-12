@@ -41,6 +41,9 @@ These are historical recovery records, not implementation claims or blanket appr
 11. [translAItor / blAIne Public Initiative Architecture — Continuation Hand-off](../hand-offs/translaitor_blaine_public_initiative_architecture_handoff_historical.md)  
     Recovers the cross-project continuation hand-off written in the website project chat, including public positioning, Phase 1 boundaries, participant agency/consent principles, and unresolved ambiguity clusters.
 
+12. [blAIne Visitor Introduction — Opening Orientation Copy](../../content/orientation/blaineme_visitor_introduction_opening_copy_historical_drafts.md)  
+    Recovers four original writing blocks: the initial first-contact and post-name messages, followed by the revised pair that offers optional narration.
+
 ## Verification and limitations
 
 - Each listed artifact was individually fetched after creation; the recovery process confirmed the fetched content matched the authored content.
