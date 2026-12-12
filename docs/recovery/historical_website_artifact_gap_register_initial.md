@@ -31,7 +31,16 @@ These two files are not active artifact gaps and must not reappear in future out
 
 These are not necessarily failures to create documents: several were presented as recommended next steps rather than user-approved deliverables. They are recorded here to prevent a proposal from being mistaken for a completed artifact.
 
-## 3. Related artifacts already recovered or present
+## 3. Historical attachment-only source candidates
+
+The raw JSON attachment metadata identifies two historical website source-code bundles that are not present under their original filenames in the current repository tree:
+
+- From `BlaineAI Website Project`: `home.html`, `index.html`, `script.js`, and `styles.css`.
+- From `Website Redesign Planning`: `home_v2.html`, `index_v2.html`, `README_v2.md`, `script_v2.js`, and `styles_v2.css`.
+
+Their original bytes were not available through the raw JSON archives or the Library surfaces inspected in this recovery. The current `site/` and `prototype/v0/` files are not proven equivalents; the recorded sizes already show that at least some files differ. These nine attachment-only files remain unresolved historical source-artifact candidates. Do not recreate them from current files or assume they were committed elsewhere. See `historical_chat_attachment_inventory_2026-12-11.md`.
+
+## 4. Related artifacts already recovered or present
 
 The following relevant records do exist in the repository and should not be recreated under new names:
 
@@ -50,7 +59,7 @@ The following relevant records do exist in the repository and should not be recr
 - `docs/codex/cics_initial_repository_rag_assessment_prompt_historical.md` — recovers the complete read-only CICS state-assessment prompt proposed as a prerequisite to the website's later CICS-powered historical research.
 - `docs/codex/website_historical_reconstruction_codex_prompt_incomplete_fragment.md` — preserves an incomplete website-archive reconstruction prompt. The original ends mid-path in both Markdown and raw JSON; it must not be executed or silently completed.
 
-## 4. Recovery rules
+## 5. Recovery rules
 
 1. The two private-showcase fundraising blueprints are intentionally excluded; do not search for or recreate them.
 2. Do not turn proposed deliverables into authoritative specifications without checking for later decisions and obtaining any required approval.
@@ -58,7 +67,7 @@ The following relevant records do exist in the repository and should not be recr
 4. Preserve the difference between a missing file in this repository, a proposal that was never completed, and a file that may exist elsewhere.
 5. When local storage is searched for any other in-scope original, record the exact search roots and results. Do not assume historical filesystem paths are current.
 
-## 5. Next useful recovery step
+## 6. Next useful recovery step
 
 Continue reviewing the remaining website-related conversations for named deliverables, writing blocks, explicit hand-offs, and implementation requirements that are not represented in the repository. Prioritize original artifacts and source-faithful recovery over creating new specifications.
 
