@@ -35,6 +35,12 @@ These are historical recovery records, not implementation claims or blanket appr
 9. [Prototype v0 — Orientation Hub & Persistent Settings Continuation Hand-off](../hand-offs/website_prototype_v0_orientation_hub_persistent_settings_handoff_historical.md)  
    A distinct prototype snapshot recording the shift from forced linear onboarding to a user-selectable orientation hub, persistent tone/understanding settings, separation of system status from conversation, and unresolved implementation issues.
 
+10. [AI Beast Exosystem — Website Content Extraction](../project-profiles/ai_beast_exosystem_website_content_extraction_historical.md)  
+    Recovers the historical website extraction for the local multi-node AI compute environment, with explicit cautions that its hAiV naming and node status are historical and superseded/uncertain.
+
+11. [translAItor / blAIne Public Initiative Architecture — Continuation Hand-off](../hand-offs/translaitor_blaine_public_initiative_architecture_handoff_historical.md)  
+    Recovers the cross-project continuation hand-off written in the website project chat, including public positioning, Phase 1 boundaries, participant agency/consent principles, and unresolved ambiguity clusters.
+
 ## Verification and limitations
 
 - Each listed artifact was individually fetched after creation; the recovery process confirmed the fetched content matched the authored content.
@@ -49,7 +55,6 @@ The two private-showcase blueprint filenames previously noted as absent are inte
 
 ## Next recovery targets
 
-1. Continue checking remaining source conversations and their project-specific outputs against the current GitHub tree.
-2. Continue checking remaining source conversations and their project-specific outputs against the current GitHub tree.
-3. Reconcile historical proposals with the latest project records before creating any new authoritative specification.
-4. Do not invent the proposed Experience Charter, project-registry schema, or navigation-action contract; locate existing originals first or create them later through an explicit approval process.
+1. Continue checking the remaining source conversations, raw JSON branches, and any source-linked attachments for original deliverables not yet represented in the repository.
+2. Reconcile historical proposals with the latest project records before creating any new authoritative specification.
+3. Do not invent the proposed Experience Charter, project-registry schema, or navigation-action contract; locate existing originals first or create them later through an explicit approval process.
