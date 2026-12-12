@@ -8,7 +8,7 @@ The 20 raw JSON archives under `extracted_chats/` were inspected for message-lev
 - 115 attachment references recorded.
 - One repeated reference in the Website Ecosystem Review archive points to the same PNG attachment ID twice; therefore the count includes one duplicate reference.
 - The raw JSON archives preserve attachment names, file IDs, sizes, and sometimes MIME types or Library IDs. They do not contain the original attachment bytes.
-- A Library search scoped to the historical attachment file IDs returned no results. A Library filename listing for HTML, JavaScript, and CSS files also returned no results. This does not establish that the files do not exist on local drives or in the original conversations; it means their bytes were not available through the inspected repository or Library surfaces during this recovery.
+- A Library search scoped to the historical attachment file IDs returned no results. A Library filename listing for HTML, JavaScript, and CSS files also returned no results. A code-search pass across all 43 repositories accessible to the connected GitHub account found no matches for the versioned filenames `home_v2.html`, `index_v2.html`, `script_v2.js`, `styles_v2.css`, or the original `home.html`. The current website repository does contain files named `index.html`, `script.js`, and `styles.css`, but their recorded sizes differ from the attached files, so they are not established as the same artifacts. This does not establish that the originals do not exist on local drives or in the original conversations; it means their bytes were not available through the inspected repository or Library surfaces during this recovery.
 
 ## Conversation inventory
 
