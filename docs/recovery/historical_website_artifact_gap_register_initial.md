@@ -1,0 +1,58 @@
+# blaineai.me Historical Artifact Gap Register — Initial Findings
+
+## Scope
+
+This register records website-related artifacts explicitly named, proposed, or identified in the reviewed historical conversations and checks whether corresponding files are present in the current GitHub repository tree.
+
+Repository: `blainesmith33/blaineai.me_website`
+
+Assessment basis: current GitHub tree inspected during the December 11, 2026 historical recovery session, plus the cited extracted conversations.
+
+**Important limitation:** “Not found” means no matching artifact was located in this repository tree. It does not establish that the file never existed, was not created in another repository, or is not present on a local drive. Local storage has not been searched in this assessment.
+
+## 1. Explicitly named historical files not found in this repository
+
+| Candidate artifact | Historical evidence | Finding | Next action |
+|---|---|---|---|
+| `private_showcase_experience_blueprint_v1.md` | `Blaineai.me Project Evolution (1)`, lines 233–314 and 816–838 | Not found in current GitHub tree | Search designated local project/storage locations before recreating |
+| `private_showcase_experience_blueprint_v1.1.md` | Same conversation and source ranges | Not found in current GitHub tree | Search designated local project/storage locations before recreating |
+
+The historical conversation explicitly says these blueprints had been mentioned previously and might still exist locally. Their contents must not be reconstructed from filenames or summaries.
+
+## 2. Proposed deliverables not found as completed artifacts
+
+| Candidate deliverable | Historical evidence | Finding | Classification |
+|---|---|---|---|
+| blaineai.me Experience Charter | `Blaineai.me Project Evolution`, lines 4478–4513 | Recommended as the bridge between extracted content and website design; no completed charter identified in the reviewed repository tree | Proposed, not evidenced as created |
+| Canonical project-registry data model/schema | Same conversation, lines 5628–5938 | Explicitly identified as the next architectural step; no dedicated registry schema file found | Proposed, not evidenced as created |
+| Formal spatial navigation-action contract | `Blaineai.me Project Evolution (1)`, lines 384–580 | Natural-language-to-structured-navigation actions described, but no formal action schema or validation contract found | Conceptual requirement; specification unresolved |
+| Governed public knowledge-layer specification | Same conversation, lines 384–580 | Public/private separation, approved metadata, evidence, relationships and publication permissions described, but no complete technical specification found | Conceptual architecture; specification unresolved |
+| Formal source/provenance and relationship verification model for spatial graph | Same conversation, lines 233–314 and 580–867 | Meaningful relationships and evidence-backed connections required; canonical verification/versioning model not located | Conceptual requirement; design unresolved |
+
+These are not necessarily failures to create documents: several were presented as recommended next steps rather than user-approved deliverables. They are recorded here to prevent a proposal from being mistaken for a completed artifact.
+
+## 3. Related artifacts already recovered or present
+
+The following relevant records do exist in the repository and should not be recreated under new names:
+
+- `docs/architecture/project_registry_github_inspection_and_reconciliation_architecture_historical.md` — recovers the project registry, project inspection, publication controls, and repository/README reconciliation architecture.
+- `docs/architecture/spatial_knowledge_environment_and_ai_navigation_historical.md` — recovers spatial navigation, AI-directed travel, and the governed knowledge/provider separation.
+- `docs/templates/canonical_website_project_extraction_template.md` — existing canonical extraction template.
+- `docs/templates/website_content_extraction_framework_tiered_historical.md` — recovers the user's explicit five-tier extraction hierarchy.
+- `docs/implementation/codex_foundation_proof_implementation_directive.md` — records the approved working intellectual and personality mode taxonomies for the foundation proof; these should not be mistaken for a completed site-wide mode implementation.
+- `docs/codex/blaineme_repository_audit_and_spatial_reconciliation_prompts_historical.md` — existing historical Codex audit/reconciliation prompts.
+- `prototype/PROTOTYPE_CHARTER.md` and `prototype/v0/` — existing prototype charter and prototype source; historical presence does not prove current runtime behavior.
+
+## 4. Recovery rules
+
+1. Do not recreate the two named private-showcase blueprints until the designated local storage locations have been searched.
+2. Do not turn proposed deliverables into authoritative specifications without checking for later decisions and obtaining any required approval.
+3. Do not infer implementation from a design document or from a historical hand-off.
+4. Preserve the difference between a missing file in this repository, a proposal that was never completed, and a file that may exist elsewhere.
+5. When local storage is searched, record the exact search roots and results. Do not assume historical filesystem paths are current.
+
+## 5. Next useful recovery step
+
+Search the designated local website/project archives for the two named private-showcase blueprints. If they are recovered, compare them against the later spatial knowledge-environment direction and preserve their historical evolution. If they are not found, retain that as an unresolved gap rather than fabricating their contents.
+
+After that, continue reviewing remaining extracted conversations for named deliverables, writing blocks, explicit hand-offs, and implementation requirements that are not represented in the repository.
