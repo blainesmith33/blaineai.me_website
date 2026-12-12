@@ -118,3 +118,11 @@ The full-export reconstruction should:
 Until the local archive is accessible, continue source-faithful review of the 20 selected exports and retain the attachment-only code files and project-profile gaps as unresolved.
 
 Do not create the proposed broader Experience Charter, project-registry schema, navigation-action contract, or knowledge-layer specification as a substitute for locating historical originals. If no original is found, retain the gap as unresolved until the user explicitly authorizes new design work.
+
+## 9. Follow-up writing-block and hand-off coverage review — 2026-12-11
+
+A follow-up targeted review enumerated all 21 Markdown exports under `extracted_chats/`, checked writing-block delimiters and hand-off markers, and cross-checked the identified artifacts against the repository tree. The coverage report is `historical_website_writing_block_and_handoff_coverage_2026-12-11.md`.
+
+**Finding:** Within the targeted review scope, all identified standalone writing blocks, Codex prompts, hand-offs, and project-content extractions have corresponding repository records. This pass found no additional missing standalone writing-block document to recreate.
+
+This does not close the separately documented source-attachment gaps or unresolved project-profile and architecture-specification gaps. The coverage review is targeted, not a claim of exhaustive line-by-line semantic review of all Markdown and raw JSON content.
