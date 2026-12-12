@@ -45,6 +45,7 @@ The following relevant records do exist in the repository and should not be recr
 - `docs/hand-offs/website_prototype_v0_orientation_hub_persistent_settings_handoff_historical.md` — recovered in the current continuation; preserves a distinct prototype state with selectable orientation, persistent settings, and separate system/conversation channels.
 - `docs/project-profiles/ai_beast_exosystem_website_content_extraction_historical.md` — recovered from the AI Beast Exosystem extraction; explicitly marked as historical and qualified for later hAiV naming evolution.
 - `docs/hand-offs/translaitor_blaine_public_initiative_architecture_handoff_historical.md` — recovered from a website-project conversation; cross-project hand-off, not a current technical or participant-consent confirmation.
+- `content/orientation/blaineme_visitor_introduction_opening_copy_historical_drafts.md` — recovers four original visitor-introduction writing blocks, including the later optional-narration revision.
 
 ## 4. Recovery rules
 
