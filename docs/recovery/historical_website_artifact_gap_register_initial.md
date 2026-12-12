@@ -47,6 +47,8 @@ The following relevant records do exist in the repository and should not be recr
 - `docs/hand-offs/translaitor_blaine_public_initiative_architecture_handoff_historical.md` — recovered from a website-project conversation; cross-project hand-off, not a current technical or participant-consent confirmation.
 - `content/orientation/blaineme_visitor_introduction_opening_copy_historical_drafts.md` — recovers four original visitor-introduction writing blocks, including the later optional-narration revision.
 - `docs/hand-offs/peis_multi_agent_environment_historical_final_handoff.md` — recovers the PEIS multi-agent/Open WebUI hand-off pasted into a website extraction chat; includes a caution about later corrections in the same source conversation.
+- `docs/codex/cics_initial_repository_rag_assessment_prompt_historical.md` — recovers the complete read-only CICS state-assessment prompt proposed as a prerequisite to the website's later CICS-powered historical research.
+- `docs/codex/website_historical_reconstruction_codex_prompt_incomplete_fragment.md` — preserves an incomplete website-archive reconstruction prompt. The original ends mid-path in both Markdown and raw JSON; it must not be executed or silently completed.
 
 ## 4. Recovery rules
 
