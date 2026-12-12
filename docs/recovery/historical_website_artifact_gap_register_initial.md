@@ -38,7 +38,7 @@ The raw JSON attachment metadata identifies two historical website source-code b
 - From `BlaineAI Website Project`: `home.html`, `index.html`, `script.js`, and `styles.css`.
 - From `Website Redesign Planning`: `home_v2.html`, `index_v2.html`, `README_v2.md`, `script_v2.js`, and `styles_v2.css`.
 
-Their original bytes were not available through the raw JSON archives or the Library surfaces inspected in this recovery. The current `site/` and `prototype/v0/` files are not proven equivalents; the recorded sizes already show that at least some files differ. These nine attachment-only files remain unresolved historical source-artifact candidates. Do not recreate them from current files or assume they were committed elsewhere. See `historical_chat_attachment_inventory_2026-12-11.md`.
+Their original bytes were not available through the raw JSON archives or the Library surfaces inspected in this recovery. A code-search pass across all 43 repositories accessible to the connected GitHub account found no matches for `home.html`, `home_v2.html`, `index_v2.html`, `script_v2.js`, or `styles_v2.css`. The current `site/` and `prototype/v0/` files are not proven equivalents; the recorded sizes already show that the similarly named `index.html`, `script.js`, and `styles.css` files differ from the attachments. These nine attachment-only files remain unresolved historical source-artifact candidates. Do not recreate them from current files or assume they were committed elsewhere. See `historical_chat_attachment_inventory_2026-12-11.md`.
 
 ## 4. Related artifacts already recovered or present
 
