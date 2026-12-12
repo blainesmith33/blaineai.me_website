@@ -56,13 +56,13 @@ These are historical recovery records, not implementation claims or blanket appr
 16. [Historical Website Conversation Attachment Inventory](historical_chat_attachment_inventory_2026-12-11.md)  
     Inventories 115 attachment references across the 20 raw chat archives, identifies two historical website source-code bundles (nine files) not present under their original names in the repository, and records recovery limitations for attached source documents and images.
 
-17. [Buy Me a Coffee — Participation & Sustainability Hand-off](../hand-offs/buy_me_a_coffee_participation_sustainability_handoff_historical.md)  
+17. [Buy Me a Coffee — Participation & Sustainability Hand-off](../ecosystem/buy_me_a_coffee_project_handoff_v1.md)  
     Recovers the sibling ecosystem hand-off that reframes support as broad participation rather than a donation/tip page.
 
-18. [Human Capability Project — Research Foundation Hand-off](../hand-offs/human_capability_project_research_foundation_handoff_historical.md)  
+18. [Human Capability Project — Research Foundation Hand-off](../ecosystem/human_capability_project_handoff_v1.md)  
     Recovers the HCP hand-off defining it as the interdisciplinary research and philosophical foundation whose articles are outputs rather than the project itself.
 
-19. [LinkedIn — Public Discovery & Context Hand-off](../hand-offs/linkedin_public_discovery_context_handoff_historical.md)  
+19. [LinkedIn — Public Discovery & Context Hand-off](../ecosystem/linkedin_project_handoff_v1.md)  
     Recovers the LinkedIn hand-off describing its role as public entry point and living journal for the ecosystem's evolving ideas.
 
 20. [blAIne Ecosystem — LinkedIn Project Description](../../content/social/blaineme_ecosystem_linkedin_project_description_historical.md)  
