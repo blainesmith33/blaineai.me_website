@@ -2,7 +2,7 @@
 
 ## Scope
 
-This index lists the standalone recovery artifacts created during the continuation of the historical website review on December 11, 2026. Each document was committed to `main` and fetched again to verify its contents.
+This index lists 22 relevant artifacts recovered or identified during the historical website review on December 11, 2026. Some were newly created from source conversations; others already existed in the repository and were confirmed as the canonical copy rather than duplicated. Newly created files were fetched after creation to verify their contents, and existing files were fetched to confirm their presence and relevance.
 
 These are historical recovery records, not implementation claims or blanket approval of every recommendation in the source conversations.
 
