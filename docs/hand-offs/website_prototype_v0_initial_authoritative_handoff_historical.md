@@ -1,0 +1,485 @@
+# blAIne Website Prototype v0 — Initial Authoritative Hand-off (Historical Snapshot)
+
+## Historical recovery note
+
+Source: `extracted_chats/blAIne Website Development_6a39efbb-e200-83e8-b2f1-dbd56f3d8fec.md`, lines 1–475.
+
+This is the initial authoritative hand-off supplied at the beginning of the blAIne Website Development conversation. It is preserved as the baseline snapshot preceding later refinements and more detailed continuation hand-offs. Its implementation claims and repository paths are historical and have not been independently verified against the current checkout.
+
+---
+
+# blAIne Website Development
+
+- Conversation ID: `6a39efbb-e200-83e8-b2f1-dbd56f3d8fec`
+- Exported: 2026-12-10T21:33:57.027Z
+- Scope: human-visible user/assistant messages on the active conversation branch
+- Raw source: matching .raw.json archive containing the complete ChatGPT conversation endpoint response
+
+---
+
+## User
+
+AUTHORITATIVE (LOCKED)
+Charter Reference
+
+Project: blaineai.me Website Prototype (v0)
+
+Purpose:
+
+Create a guided, interactive introduction to the blAIne ecosystem that:
+
+Introduces visitors to blAIne
+Establishes continuity between visits
+Learns visitor preferences
+Adapts explanation depth and tone
+Guides visitors through foundational ecosystem concepts
+Unlocks free exploration after orientation
+
+The website is intended to function as a living knowledge ecosystem rather than a traditional static website.
+
+Mission Reference
+
+Current umbrella mission direction:
+
+Exploring how humans and AI can work together without sacrificing transparency, honesty, agency, governance, accountability, or continuity.
+
+Current website direction:
+
+Introduce visitors to the blAIne ecosystem through a guided, adaptive orientation experience that progressively unlocks deeper exploration.
+
+Governance Status
+
+Governance artifacts:
+
+IN PROGRESS
+
+Website architecture:
+
+EVOLVING
+
+Prototype status:
+
+ACTIVE DEVELOPMENT
+
+Immutable Decisions
+LOCKED
+Core Values Footer
+
+Footer remains visible across the experience:
+
+Transparency • Honesty • Agency
+
+Requirements:
+
+Fixed near bottom of screen
+Hidden when content would overlap it
+Returns when overlap no longer exists
+Guided Orientation Exists
+
+Visitors do NOT immediately enter the ecosystem.
+
+Visitors first receive:
+
+Identity continuity
+Explanation-level selection
+Tone selection
+Guided orientation
+Ecosystem unlock
+Explanation Levels
+
+Supported:
+
+Beginner
+Intermediate
+Advanced
+Expert
+
+Stored locally.
+
+Tone Selection Exists
+
+Stored locally.
+
+Used later to alter presentation style.
+
+blAIne Visual Identity
+
+Anywhere the literal term:
+
+blAIne
+
+appears:
+
+AI portion is blue
+Same accent color as logo
+
+Applies to:
+
+Splash
+Buttons
+Conversation text
+Guided tour content
+Future content
+blAIne Terminology
+
+The orientation must distinguish:
+
+Blaine (person)
+blAIne (ecosystem)
+blAIne hardware
+blAIne orchestration layer
+
+These are separate concepts.
+
+Guided Tour Topic Order
+
+Current authoritative orientation flow:
+
+Who is Blaine?
+What is blAIne?
+Hardware vs Orchestrator
+Specialization
+Domains
+Retrieval & Training
+Specialization Orchestration
+
+After completion:
+
+Unlock ecosystem.
+
+Future Work Is NOT Orientation Priority
+
+Future projects/research are:
+
+Not primary onboarding
+Not early orientation topics
+
+May appear later after ecosystem unlock.
+
+Active Rules
+Visitor Continuity
+
+System stores visitor information locally.
+
+Current implementation includes:
+
+Multiple remembered profiles
+Active profile
+Understanding level
+Tone preference
+
+Stored in browser localStorage.
+
+Multi-Profile Memory
+
+System supports:
+
+blaine
+Kimberly
+...
+
+Profile list.
+
+Visitors can:
+
+Select remembered identity
+Add new identity
+Remove remembered identities
+Text Lifecycle
+
+Current direction:
+
+Orientation text should not endlessly accumulate.
+
+Older stages should:
+
+Fade away
+Clear
+Make room for next stage
+
+Goal:
+
+Maintain motion and progression.
+
+Guided Tour Structure
+
+Each concept is presented as:
+
+Orientation system card
+Explanation based on selected understanding level
+Continue button
+
+Current button:
+
+I Understand
+
+Final card:
+
+Unlock Ecosystem
+Current Authoritative State
+
+Repository:
+
+/run/media/deck/932/blAIne/website/blaineai.me
+
+Current prototype:
+
+prototype/v0
+
+Primary files:
+
+prototype/v0/index.html
+prototype/v0/styles.css
+prototype/v0/script.js
+
+Current status:
+
+Working
+Splash screen
+Logo animation
+Initialize button
+Typing engine
+Identity capture
+Multiple profile memory
+Profile selection
+Understanding level selection
+Tone selection
+Guided orientation framework
+Ecosystem unlock framework
+Footer values system
+Recently Fixed
+blAIne Styling
+
+Implemented:
+
+renderBlAIneText(...)
+
+Purpose:
+
+Render:
+
+blAIne
+
+with blue AI styling.
+
+Multi-Profile Memory
+
+Implemented:
+
+Profile storage
+Active profile tracking
+Profile deletion framework
+Splash System
+
+Implemented:
+
+Logo lift animation
+System-line fade
+Text introduction
+Explicit UNKNOWN Entries
+UNKNOWN
+
+Final ecosystem unlock architecture.
+
+Current unlock screen is placeholder.
+
+Needs redesign.
+
+UNKNOWN
+
+How ecosystem areas are ultimately displayed after unlock.
+
+Current version:
+
+ONLINE system rows
+
+Prototype only.
+
+UNKNOWN
+
+Final navigation architecture.
+
+Potential directions:
+
+Knowledge graph
+Domain catalog
+Adaptive explorer
+Ecosystem map
+
+Not decided.
+
+UNKNOWN
+
+How tone system ultimately affects content rendering.
+
+Currently stored.
+
+Not fully implemented.
+
+DESCRIPTIVE (NON-AUTHORITATIVE)
+What Was Accomplished
+
+The onboarding experience evolved from a simple splash page into a structured orientation system.
+
+Major progression:
+
+Phase 1
+
+Original:
+
+Logo
+Initialize Button
+Static Values
+Phase 2
+
+Added:
+
+Introductory conversation
+Name capture
+Continuity concept
+Phase 3
+
+Added:
+
+Understanding-level selection
+Tone selection
+
+Reason:
+
+The ecosystem requires multiple explanation depths.
+
+Different visitors require different abstraction levels.
+
+Phase 4
+
+Identified foundational onboarding concepts.
+
+Rejected earlier assumptions that project list itself should be onboarding.
+
+Shifted to conceptual orientation:
+
+Who is Blaine?
+What is blAIne?
+Hardware vs Orchestrator
+Specialization
+Domains
+Retrieval
+Orchestration
+Phase 5
+
+Built guided orientation card system.
+
+Visitors now move through concepts sequentially.
+
+Phase 6
+
+Implemented local profile continuity.
+
+System now remembers identities across visits.
+
+Expanded from single remembered identity to multiple remembered identities.
+
+Phase 7
+
+Implemented visual identity consistency.
+
+Goal:
+
+Every occurrence of:
+
+blAIne
+
+shares recognizable styling.
+
+Most Important Remaining Work
+1. Fix Remaining blAIne Styling Inconsistencies
+
+Observed:
+
+Some dynamically-rendered content still displays:
+
+blAIne
+
+without blue AI styling.
+
+Need audit.
+
+2. Fix Profile-Selection Flow Edge Cases
+
+Recently modified.
+
+Requires testing.
+
+Potential regressions likely.
+
+3. Improve Text Lifecycle
+
+Current accumulation still exists in some flows.
+
+Desired behavior:
+
+Stage appears
+Pause
+Fade
+Next stage appears
+
+rather than endless stacking.
+
+4. Improve Ecosystem Unlock
+
+Current unlock is placeholder.
+
+Needs transformation into:
+
+Conceptual ecosystem entry point.
+
+5. Implement Tone System
+
+Currently:
+
+Stored.
+
+Not actually changing content.
+
+6. Build Adaptive Content System
+
+Goal:
+
+Same concept.
+
+Different explanation.
+
+Example:
+
+What is blAIne?
+
+Beginner:
+Simple.
+
+Expert:
+Architectural.
+
+Tone modifies presentation further.
+
+7. Free Exploration Architecture
+
+Major future design task.
+
+Likely highest-value unresolved website problem.
+
+Need visitor experience after orientation.
+
+Current UI Observation
+
+User's latest design preference:
+
+The blue AI styling should remain blue but should not visually overpower text while text is fading.
+
+Likely direction:
+
+Strong glow only in logos/headings.
+Minimal or no glow in body text.
+
+This was discussed but NOT yet implemented.
+
+HAND-OFF COMPLETE — AWAITING APPROVAL
