@@ -74,10 +74,14 @@ These are historical recovery records, not implementation claims or blanket appr
 22. [translAItor / blAIne Public Initiative Architecture — Earlier Historical Hand-off](../ecosystem/translaitor_public_initiative_architecture_handoff_historical.md)  
     Existing earlier hand-off covering the blAIne/translAItor project hierarchy, public positioning, three-phase concept, ethical foundations, and ambiguity clusters. The later continuation hand-off is listed separately as item 11.
 
+
+23. [Historical Website Writing-Block & Hand-off Coverage](historical_website_writing_block_and_handoff_coverage_2026-12-11.md)  
+    Cross-checks the 21 extracted Markdown conversations for standalone writing blocks, Codex prompts, hand-offs, and project-content extractions; maps identified artifacts to their repository records and lists the remaining unresolved recovery items. No additional missing standalone writing-block document was identified within the targeted review scope.
+
 ## Verification and limitations
 
 - Each listed artifact was individually fetched after creation; the recovery process confirmed the fetched content matched the authored content.
-- The source Markdown conversations were reviewed in targeted ranges, and raw JSON branch topology was checked across all 20 raw archives.
+- The source Markdown conversations were reviewed in targeted ranges across all 21 extracted Markdown exports. Writing blocks, hand-off markers, and project-extraction outputs were cross-checked against the current repository tree. Raw JSON branch topology was checked across the 20 raw archives.
 - The raw JSON review was structural and targeted; it was not a complete semantic review of every raw message or attachment.
 - Local drives and other repositories have not been searched for the missing private showcase blueprints.
 - No website code, deployment configuration, or runtime behavior was changed in this recovery batch.
