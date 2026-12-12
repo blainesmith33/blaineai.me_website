@@ -32,6 +32,9 @@ These are historical recovery records, not implementation claims or blanket appr
 8. [translAItor Phase 1 Website Profile](../project-profiles/translaitor_phase1_website_profile_historical.md)  
    User-authored Phase 1 technical and UX direction, evaluation philosophy, public identity hierarchy, and fundraising posture, separated from assistant synthesis and current implementation status.
 
+9. [Prototype v0 — Orientation Hub & Persistent Settings Continuation Hand-off](../hand-offs/website_prototype_v0_orientation_hub_persistent_settings_handoff_historical.md)  
+   A distinct prototype snapshot recording the shift from forced linear onboarding to a user-selectable orientation hub, persistent tone/understanding settings, separation of system status from conversation, and unresolved implementation issues.
+
 ## Verification and limitations
 
 - Each listed artifact was individually fetched after creation; the recovery process confirmed the fetched content matched the authored content.
@@ -40,9 +43,13 @@ These are historical recovery records, not implementation claims or blanket appr
 - Local drives and other repositories have not been searched for the missing private showcase blueprints.
 - No website code, deployment configuration, or runtime behavior was changed in this recovery batch.
 
+## Scope correction
+
+The two private-showcase blueprint filenames previously noted as absent are intentionally out of scope following the user's clarification that they belonged to a friends-focused fundraising effort that is no longer needed. They are not outstanding recovery items and must not be searched for or recreated.
+
 ## Next recovery targets
 
-1. Search the designated local storage locations for `private_showcase_experience_blueprint_v1.md` and `private_showcase_experience_blueprint_v1.1.md`.
+1. Continue checking remaining source conversations and their project-specific outputs against the current GitHub tree.
 2. Continue checking remaining source conversations and their project-specific outputs against the current GitHub tree.
 3. Reconcile historical proposals with the latest project records before creating any new authoritative specification.
 4. Do not invent the proposed Experience Charter, project-registry schema, or navigation-action contract; locate existing originals first or create them later through an explicit approval process.
