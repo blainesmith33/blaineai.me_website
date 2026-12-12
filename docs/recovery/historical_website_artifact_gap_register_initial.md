@@ -104,6 +104,17 @@ The following relevant records do exist in the repository and should not be recr
 
 ## 8. Next useful recovery step
 
-Continue reviewing the remaining website-related conversations for named deliverables, writing blocks, explicit hand-offs, and implementation requirements that are not represented in the repository. Prioritize original artifacts and source-faithful recovery over creating new specifications.
+The next major historical-reconstruction task is to search the user's full OpenAI export at the historically supplied location `/run/media/deck/WD5T/data_archive/chat_exports/` for all website-related work, not just the 20 selected conversation exports currently stored in this repository. The source conversation described an 880-conversation archive, but that count and current path have not been independently verified in this session, and no local-drive scan has been performed.
+
+The full-export reconstruction should:
+
+- Identify relevant conversations by content, not title alone.
+- Preserve conversation IDs, timestamps, active/alternate branches, and source provenance.
+- Find website discussions embedded in project, architecture, governance, prototype, GitHub, and AI-navigation conversations.
+- Identify original documents, code, screenshots, and other attachments.
+- Compare recovered requirements and artifacts against this repository without duplicating or overwriting existing work.
+- Keep the two private-showcase fundraising blueprints excluded, as directed by the user.
+
+Until the local archive is accessible, continue source-faithful review of the 20 selected exports and retain the attachment-only code files and project-profile gaps as unresolved.
 
 Do not create the proposed broader Experience Charter, project-registry schema, navigation-action contract, or knowledge-layer specification as a substitute for locating historical originals. If no original is found, retain the gap as unresolved until the user explicitly authorizes new design work.
