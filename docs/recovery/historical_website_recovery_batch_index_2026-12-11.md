@@ -1,0 +1,48 @@
+# Historical Website Recovery — Batch Index (2026-12-11)
+
+## Scope
+
+This index lists the standalone recovery artifacts created during the continuation of the historical website review on December 11, 2026. Each document was committed to `main` and fetched again to verify its contents.
+
+These are historical recovery records, not implementation claims or blanket approval of every recommendation in the source conversations.
+
+## Recovered documents
+
+1. [Project Registry, GitHub Inspection & Reconciliation Architecture](../architecture/project_registry_github_inspection_and_reconciliation_architecture_historical.md)  
+   Complete project registry, publication controls, differentiated project presentation, GitHub-backed inspection, local/remote reconciliation, README coverage, and evidence-based maturity audits.
+
+2. [Spatial Knowledge Environment & AI Navigation Architecture](../architecture/spatial_knowledge_environment_and_ai_navigation_historical.md)  
+   Spatial navigation as a real representation of the ecosystem, with blAIne translating visitor requests into controlled navigation actions.
+
+3. [Tiered Website Content Extraction Framework](../templates/website_content_extraction_framework_tiered_historical.md)  
+   The user's five-tier extraction requirements, source-fidelity rules, exclusions, and final project-record format.
+
+4. [Historical Website Artifact Gap Register — Initial Findings](historical_website_artifact_gap_register_initial.md)  
+   Named files not found in the GitHub tree and proposed deliverables that were not found as completed artifacts. It explicitly distinguishes repository absence from proof that a file never existed.
+
+5. [Website Revamp / Public Ecosystem Environment Hand-off](../hand-offs/website_revamp_public_ecosystem_environment_handoff_historical.md)  
+   Historical splash, visual identity, visitor continuity, accessibility, capability transparency, orientation philosophy, prototype snapshot, and unknowns.
+
+6. [Master Website Architecture — Chats 1–11 Historical Synthesis](../architecture/master_website_architecture_chats_1_to_11_historical_synthesis.md)  
+   Evidence and uncertainty, human-first design, progressive disclosure, agency, governance, continuity, editorial fidelity, and structural website principles distilled from the eleven-chat extraction sequence.
+
+7. [Raw-JSON Branch Review](raw_json_branch_review_2026-12-11.md)  
+   Structural branch inventory of the 20 raw JSON archives, with targeted review of non-active nodes.
+
+8. [translAItor Phase 1 Website Profile](../project-profiles/translaitor_phase1_website_profile_historical.md)  
+   User-authored Phase 1 technical and UX direction, evaluation philosophy, public identity hierarchy, and fundraising posture, separated from assistant synthesis and current implementation status.
+
+## Verification and limitations
+
+- Each listed artifact was individually fetched after creation; the recovery process confirmed the fetched content matched the authored content.
+- The source Markdown conversations were reviewed in targeted ranges, and raw JSON branch topology was checked across all 20 raw archives.
+- The raw JSON review was structural and targeted; it was not a complete semantic review of every raw message or attachment.
+- Local drives and other repositories have not been searched for the missing private showcase blueprints.
+- No website code, deployment configuration, or runtime behavior was changed in this recovery batch.
+
+## Next recovery targets
+
+1. Search the designated local storage locations for `private_showcase_experience_blueprint_v1.md` and `private_showcase_experience_blueprint_v1.1.md`.
+2. Continue checking remaining source conversations and their project-specific outputs against the current GitHub tree.
+3. Reconcile historical proposals with the latest project records before creating any new authoritative specification.
+4. Do not invent the proposed Experience Charter, project-registry schema, or navigation-action contract; locate existing originals first or create them later through an explicit approval process.
