@@ -53,7 +53,20 @@ The historical website-content hand-off lists several extraction items as comple
 
 These are content-recovery gaps, not authorization to create new project definitions. The original source material may exist in other project repositories, Library files, or local storage not inspected here.
 
-## 5. Related artifacts already recovered or present
+## 5. Historical implementation directives not reflected in the current committed prototype
+
+### Persistent Transparency · Honesty · Agency footer
+
+The `Onboarding Architecture Refinement` conversation records a direct user requirement that the principles footer remain visible throughout the onboarding/orientation experience. The final command proposed in that conversation changes `showChoices()` so it removes the `covered` class and changes `.principles-footer.covered` from `opacity: 0` to `opacity: 1` with no transition (source conversation lines 332–954; final proposed patch at the end of the chat).
+
+The current committed `prototype/v0/` files still contain the pre-fix behavior:
+
+- `prototype/v0/script.js` adds the `covered` class in `showChoices()` (line 281).
+- `prototype/v0/styles.css` defines `.principles-footer.covered { opacity: 0; ... }` (lines 611–613).
+
+The source chat ends immediately after the proposed Python patch; it contains no user-reported execution result. The current repository therefore provides no evidence that this requested change was applied. This is a confirmed mismatch between the historical desired behavior and the current committed prototype, not authorization to modify it during this recovery task.
+
+## 6. Related artifacts already recovered or present
 
 The following relevant records do exist in the repository and should not be recreated under new names:
 
@@ -75,7 +88,7 @@ The following relevant records do exist in the repository and should not be recr
 - `docs/codex/cics_initial_repository_rag_assessment_prompt_historical.md` — recovers the complete read-only CICS state-assessment prompt proposed as a prerequisite to the website's later CICS-powered historical research.
 - `docs/codex/website_historical_reconstruction_codex_prompt_incomplete_fragment.md` — preserves an incomplete website-archive reconstruction prompt. The original ends mid-path in both Markdown and raw JSON; it must not be executed or silently completed.
 
-## 6. Recovery rules
+## 7. Recovery rules
 
 1. The two private-showcase fundraising blueprints are intentionally excluded; do not search for or recreate them.
 2. Do not turn proposed deliverables into authoritative specifications without checking for later decisions and obtaining any required approval.
@@ -83,7 +96,7 @@ The following relevant records do exist in the repository and should not be recr
 4. Preserve the difference between a missing file in this repository, a proposal that was never completed, and a file that may exist elsewhere.
 5. When local storage is searched for any other in-scope original, record the exact search roots and results. Do not assume historical filesystem paths are current.
 
-## 7. Next useful recovery step
+## 8. Next useful recovery step
 
 Continue reviewing the remaining website-related conversations for named deliverables, writing blocks, explicit hand-offs, and implementation requirements that are not represented in the repository. Prioritize original artifacts and source-faithful recovery over creating new specifications.
 
