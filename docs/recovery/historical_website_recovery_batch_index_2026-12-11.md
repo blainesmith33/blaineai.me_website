@@ -47,6 +47,27 @@ These are historical recovery records, not implementation claims or blanket appr
 13. [PEIS — Multi-Agent Environment Historical Final Hand-off](../hand-offs/peis_multi_agent_environment_historical_final_handoff.md)  
     Recovers the PEIS/Open WebUI orchestration hand-off pasted into the website content-extraction conversation. Its historical JSON-only response contract is explicitly qualified by later user corrections in that same source chat.
 
+14. [CICS — Initial Repository and RAG State Assessment Codex Prompt](../codex/cics_initial_repository_rag_assessment_prompt_historical.md)  
+    Recovers the complete bounded, read-only CICS inspection prompt proposed as a prerequisite to further RAG implementation.
+
+15. [Website Historical Reconstruction Codex Prompt — Incomplete Fragment](../codex/website_historical_reconstruction_codex_prompt_incomplete_fragment.md)  
+    Preserves a separate website-archive reconstruction prompt that is truncated in both Markdown and raw JSON; it is explicitly not executable as recovered.
+
+16. [Historical Website Conversation Attachment Inventory](historical_chat_attachment_inventory_2026-12-11.md)  
+    Inventories 115 attachment references across the 20 raw chat archives, identifies two historical website source-code bundles (nine files) not present under their original names in the repository, and records recovery limitations for attached source documents and images.
+
+17. [Buy Me a Coffee — Participation & Sustainability Hand-off](../hand-offs/buy_me_a_coffee_participation_sustainability_handoff_historical.md)  
+    Recovers the sibling ecosystem hand-off that reframes support as broad participation rather than a donation/tip page.
+
+18. [Human Capability Project — Research Foundation Hand-off](../hand-offs/human_capability_project_research_foundation_handoff_historical.md)  
+    Recovers the HCP hand-off defining it as the interdisciplinary research and philosophical foundation whose articles are outputs rather than the project itself.
+
+19. [LinkedIn — Public Discovery & Context Hand-off](../hand-offs/linkedin_public_discovery_context_handoff_historical.md)  
+    Recovers the LinkedIn hand-off describing its role as public entry point and living journal for the ecosystem's evolving ideas.
+
+20. [blAIne Ecosystem — LinkedIn Project Description](../../content/social/blaineme_ecosystem_linkedin_project_description_historical.md)  
+    Recovers writing block 47291, the standalone description drafted for the blAIne Ecosystem LinkedIn project page.
+
 ## Verification and limitations
 
 - Each listed artifact was individually fetched after creation; the recovery process confirmed the fetched content matched the authored content.
