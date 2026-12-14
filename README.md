@@ -15,7 +15,13 @@ The maintained website is a small static site in `site/`:
 
 There is no build step. The pages are ordinary HTML, CSS and JavaScript. The maintained site does not currently provide a backend, account system, AI-powered navigation, production project registry, adaptive visitor profiles, or a complete interactive ecosystem explorer. The contact section currently identifies that a public contact destination is still to be added.
 
-The project descriptions are editorial summaries, not a substitute for the individual project repositories. Their maturity statements and cross-project relationships require periodic evidence-based review. Where a description differs from a project's current README, source, tests or status records, the underlying project evidence must be checked before the website copy is treated as current.
+The project descriptions are editorial summaries, not a substitute for the individual project repositories. A first comparison with the current project READMEs identified specific copy that needs a separate website-content update:
+
+- The CICS profile understates the newer governed historical-artifact reconciliation work described in the CICS repository's Phase 32D checkpoint.
+- The Shared RAG profile presents the project mainly as architecture and reconstruction design; its current README also records an extracted Python runtime and focused tests, while consumer integration and equivalence testing remain pending.
+- The PEIS profile cites a 149/149 test checkpoint as a milestone, but the current PEIS README explicitly says its substantial implementation paths are not yet connected into one verified end-to-end workflow.
+
+The KGI, Engineering RAG Corpus and DAIDP profiles also remain summaries that should be rechecked against their repositories before publication. These findings do not establish that the website copy has been corrected. Their maturity statements and cross-project relationships require periodic evidence-based review. Where a description differs from a project's current README, source, tests or status records, the underlying project evidence must be checked before the website copy is treated as current.
 
 ## Preview the website
 
