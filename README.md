@@ -1,36 +1,22 @@
-# blaineai.me — blAIne ecosystem interface
+# blaineai.me
 
-blaineai.me is the public-facing interface to the human-led blAIne ecosystem. Its purpose is to make the ecosystem's projects, research, infrastructure, principles and development evidence understandable and explorable without overstating capabilities or compromising human agency.
+[blAIne](https://blaineai.me/) introduces the ecosystem, explains its principles and describes projects at different stages of development. The website is maintained separately from the systems it describes.
 
-The long-term vision is an experiential environment, not merely a portfolio: visitors should be able to understand relationships between projects, explore supporting evidence, and choose how deeply to engage. Transparency, honesty and human agency are guiding principles.
+## Preview the website
 
-## Current implementation
-
-- `site/`: static opening, introduction and projects pages, shared CSS, JavaScript and favicon. Includes an opening transition, reduced-motion handling and responsive navigation.
-- `prototype/v0/`: separate experimental guided orientation interface, with visitor identification, local continuity and preference controls explored in historical development. Historical backup variants are retained. This is not the production site.
-- `planning/`: early website direction and content inventory.
-- `prototype/PROTOTYPE_CHARTER.md`: experimental experience scope.
-- `extracted_chats/`: historical design and decision evidence, including Markdown exports and raw JSON archives.
-- [PROJECT_STATUS.md](PROJECT_STATUS.md): implementation status, limitations and intended direction.
-
-## Architectural direction
-
-Historical discussions propose a structured ecosystem registry backed by reconciled repository evidence, explicit publication approval, and shared factual records. Conventional semantic pages and an optional spatial relationship interface would consume the same data. Adaptive intellectual depth and personality modes would change presentation, not facts. CICS could support historical continuity and provenance without duplicating shared retrieval infrastructure.
-
-A proposed Astro-based foundation would preserve the approved opening experience, direct URLs, accessibility, reduced-motion support and graceful fallback. These are future directions, not claims of implemented capabilities.
-
-## Local preview
-
-From the repository root:
+From the repository root, run
 
 ```sh
-python3 -m http.server 8000 --directory site
+python3 -m http.server 8000 --bind 127.0.0.1 --directory site
 ```
 
-Open http://localhost:8000. The experimental prototype can be served separately using `--directory prototype/v0`.
+Open [the local site](http://127.0.0.1:8000/). The opening leads to the introduction and projects pages. These pages share CSS, a small navigation and transition script, and an SVG favicon. No build step is required. Serve only `site/`.
 
-No tracked backend, Astro implementation, deployment configuration or automated test suite was identified in the reviewed baseline. Live domain deployment and runtime behavior have not been verified in this review.
+## Repository guide
 
-## Continuity
+- [PROJECT_STATUS.md](PROJECT_STATUS.md) describes verified behavior, limitations, historical direction and the pending review.
+- [prototype](prototype/PROTOTYPE_CHARTER.md) contains the separate interactive experiment and its backups. Use an isolated browser profile and origin for experiments. Reset can clear session storage and accessible cookies.
+- [planning](planning/) preserves early direction and the content inventory. [docs](docs/) and [content](content/) include historical proposals, handoffs, implementation requests and draft public copy. Check provenance and acceptance before reuse.
+- [historical](historical/README.md) contains recovered website versions, excerpts and a read-only verifier. [Reconciliation records](docs/recovery/reconciliation_2026-12-12.md) track evidence and open questions.
 
-Historical archives are evidence of evolving decisions, not automatic proof of implementation or approval. See the status document for the review boundary and remaining verification.
+The previous account's central export stays outside the project. Local current-account exports in `extracted_chats/` are ignored. Older commits still contain transcripts. Review the publication risks before distributing any clone or history.

@@ -1,53 +1,43 @@
-# PROJECT_STATUS — blaineai.me
+# blaineai.me project status
 
-## Status — 2026-12-10
+**In progress · 2026-12-13**
+Evidence baseline `1294964031fd32d56495dafc95a92b9344939488` on legacy main. The review changes are local. Reconciliation, owner acceptance and migration remain open.
 
-**Working static website source and separate experimental interactive prototype; next-generation architecture remains proposed.**
+## What works
 
-Assessment baseline: `eee28b385f1caecc7bc4572ace4bb29b5089b76c`. Local and remote were verified synchronized at this commit, with a clean working tree. The historical archive update added or revised 40 files; the resulting inventory contains 21 Markdown exports representing 20 distinct conversations, alongside raw JSON archives.
+The static opening, introduction and projects pages in [site](site/) are the maintained implementation. The opening has a plain link and a motion-aware transition. Mobile navigation responds to Escape. The projects page describes six areas including shared retrieval. Descriptions and maturity statements need individual review. The PEIS visibility statement conflicts with observed GitHub metadata. The contact prompt lacks a working contact destination.
 
-## Implemented and experimental work
+Local link and browser checks and a live response comparison are recorded in the [reconciliation](docs/recovery/reconciliation_2026-12-12.md). No deployment pipeline, backend, production registry, AI navigation, Astro application or baseline automated test suite was found. The live host's deployment source and configuration remain unverified.
 
-| Area | Status |
-| --- | --- |
-| Static opening, introduction and projects pages | Present in source |
-| Shared styling, favicon, opening transition and responsive navigation | Present in source |
-| Reduced-motion and keyboard navigation handling | Present in inspected JavaScript |
-| Guided orientation, visitor identity, settings and local continuity | Experimental prototype; historical implementation evidence, runtime unverified |
-| Multiple profiles, understanding level, tone and text speed | Historical prototype work; complete behavior not independently verified |
-| Planning direction, content inventory and prototype charter | Tracked |
-| Historical archive preservation | Synchronized at baseline |
+## Separate experiment
 
-The static site and prototype are distinct implementations. The prototype is not a deployed AI service. Historical hand-offs identify unresolved profile-selection edge cases, branding consistency, text lifecycle, placeholder ecosystem unlocking and incomplete adaptive content behavior.
+[Prototype v0](prototype/v0/) implements local names, settings, a selectable seven-topic orientation and a five-item destination display. Names do not authenticate users. Some state is shared across names, tone selection has limited effect, destination actions are incomplete and the footer still fades despite a later owner instruction. Reset clears session storage and attempts to expire readable cookies as well as clearing prototype keys. [Historical comparisons](historical/verify.py) reproduce the current prototype HTML, CSS and JavaScript from retained backups and proposed edits. They also identify a duplicated stylesheet section at line 257. The application files remain unchanged.
 
-## Intended direction
+## Direction and outstanding work
 
-The project evolved from an assistive-AI public presence into a broader ecosystem hub and then an experiential, evidence-backed interface. It should demonstrate transparency, honesty, agency, continuity and participation through its own behavior.
+The purpose expanded from project descriptions and accessibility outreach to helping visitors understand relationships, maturity and evidence at their chosen depth. In November the owner rejected the complex explorer as the immediate introduction. Later work revisits optional spatial navigation, evidence-linked project records, explicit publication controls and adaptive explanations. Keep verified facts independent of presentation. The working mode selections and foundation proof are historical directions. Their production scope needs confirmation after the later change in direction.
 
-Proposed architecture:
-- Reconcile project inventories, documentation, implementation evidence and maturity before publishing claims.
-- Maintain a structured registry of entities, relationships, capabilities, evidence and publication status.
-- Separate authoritative facts from presentation; author full-depth explanations before adaptations.
-- Support independent intellectual-depth and personality modes, with local explanation overrides that do not silently change global preferences.
-- Preserve conventional semantic navigation and direct URLs while exploring an optional spatial interface backed by the same data.
-- Use CICS for conversation provenance and continuity while preserving shared retrieval infrastructure ownership boundaries.
-- Establish a validated Astro-based foundation with a representative entity before expanding content or spatial presentation.
+The owner wanted visitors to compare the original portfolio, the translAItor revision and the experimental interface, with a warning that active work could change or break. The recovered versions are local evidence. The site offers no such comparison. The owner also wanted failures acknowledged and visitors invited to describe what happened. The prototype silently falls back to empty lists on two storage errors. The [June discussion](historical/README.md) preserves the original direction and the shorter transfer into website design. The later production scope remains open.
 
-These directions are documented in historical conversations, not verified as implemented. Final production architecture, publication workflow and deployment remain subject to review.
+The owner endorsed showing selected progress from an internally useful system while withholding sensitive material. The site presents written project summaries and reported milestones. An automatic public progress feed remains a historical idea. The [disclosure records](historical/disclosure.jsonl) at 91–97 trace the proposal, response and privacy limits.
 
-## Remaining work
+The owner proposed a space for selected free tools and rejected a blanket claim that all offerings would be free. The owner also wanted an explanation of The Human Capability Project before referring supporters here, then deferred that project’s inclusion. A dedicated CKF page and incoming link were assistant suggestions. None of those destinations appear in the maintained site. See the [public profile and referral evidence](docs/recovery/reconciliation_2026-12-12.md#professional-presence-and-attribution--6a3442ce-records-136).
 
-1. Complete historical conversation and artifact reconciliation; distinguish approved decisions, superseded proposals and missing deliverables.
-2. Reconcile the ecosystem project registry against actual repository evidence.
-3. Establish the proposed next-generation foundation with schema, relationship, build and accessibility verification while preserving the approved splash.
-4. Validate prototype behavior and decide which interaction patterns should carry forward.
-5. Implement adaptive presentation and optional spatial exploration incrementally.
-6. Verify hosting, deployment, runtime behavior and public-content boundaries before claiming production readiness.
+The [recovery index](historical/README.md) now covers the original portfolio with all nine linked pages, the v2 files, two later homepage variants and the site edits reproduced against Git. A separate [commit record](docs/recovery/legacy_recoveries.tsv) tracks earlier documentation recoveries.
 
-This ordering is an assessment synthesis, not a separately approved roadmap.
+Four screenshots supplied June 12 show a historical splash page and a translAItor page at `/home`. The latter shows “Under Construction” above eight participation options. The notice matches a proposed edit. The exact source of that rendered version remains unidentified. See the [comparison](docs/recovery/reconciliation_2026-12-12.md#june-12-website-evidence) and [attachment hashes](docs/recovery/website_attachments.tsv).
 
-## Evidence and limitations
+**Attribution correction.** The [historical translAItor profile](docs/project-profiles/translaitor_phase1_website_profile_historical.md) describes the Phase 1 technical and UX answers as direct user answers. The owner supplied text drawn from earlier assistant replies. See [initiative history](historical/initiative_history.jsonl) records 1–2 and 61, 63. The owner explicitly confirmed the public hierarchy. Treat the detailed tablet and latency proposals as design history pending separate evidence of acceptance or implementation.
 
-The December 8 static review found no tracked backend or deployment configuration. The December 10 review inspected the repository tree, planning documents, prototype charter, selected implementation files and substantial historical conversation material. GitHub retrieval limits prevented exhaustive reading of all conversations and raw JSON archives. No runtime tests, live deployment verification or complete source audit were performed. No automated test suite or Astro implementation was identified in the reviewed baseline. Historical acceptance records remain unchanged.
+The [evidence record](docs/recovery/reconciliation_2026-12-12.md) distinguishes requirements from proposals and lists missing versions, coverage and review risks. Continue the outstanding source review and privacy assessment before requesting migration approval. No new features or remote changes are part of this checkpoint.
 
-Relevant historical sources include Website Redesign Planning, Website Ecosystem Review, Website Architecture Revelations, Blaineai.me Project Evolution (both conversations), and Codex Integration for blAIne in `extracted_chats/`. Treat this status as an evidence-bounded assessment pending completion of the historical review.
+
+## Historical recovery update — 2026-12-13
+
+Recovered 42 original conversation export files from the repository's pre-existing Git history into `historical/conversations/`. These comprise 21 Markdown and 21 raw JSON files representing 20 distinct conversation IDs, including an alternate export pair.
+
+All 42 recovered files passed SHA-256 comparison against their original Git blobs. No mismatches or missing files were reported.
+
+The centralized historical archive now occupies approximately 16 MB. The archive includes original website versions, conversation exports, derived historical records, provenance indexes, recovery ledgers and verification tooling.
+
+Current-account exports remain local in `extracted_chats/` and are ignored for future commits. Historical reconciliation remains in progress. Public distribution of personal conversation material requires separate publication review.
