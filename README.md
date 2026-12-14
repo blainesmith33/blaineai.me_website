@@ -4,6 +4,10 @@ blaineai.me is the public-facing website for the blAIne ecosystem. It introduces
 
 The site's broader purpose is to help visitors develop a deeper understanding of the ideas, relationships, evidence and work behind blAIne—not simply repeat short-form social content. The longer-term direction has included an experience-led, continuity-aware environment for exploring the ecosystem. That broader vision should not be confused with functionality currently implemented in the maintained site.
 
+## Current status — 2026-12-13
+
+**In progress — historical recovery and reconciliation.** Website development and final project-profile revisions are deferred until the relevant project reconciliations are complete. The next historical review session will resume when Codex usage is available. This README is an interim status record, not a declaration of reconciliation completion or migration readiness.
+
 ## Current implementation
 
 The maintained website is a small static site in `site/`:
@@ -15,13 +19,7 @@ The maintained website is a small static site in `site/`:
 
 There is no build step. The pages are ordinary HTML, CSS and JavaScript. The maintained site does not currently provide a backend, account system, AI-powered navigation, production project registry, adaptive visitor profiles, or a complete interactive ecosystem explorer. The contact section currently identifies that a public contact destination is still to be added.
 
-The project descriptions are editorial summaries, not a substitute for the individual project repositories. A first comparison with the current project READMEs identified specific copy that needs a separate website-content update:
-
-- The CICS profile understates the newer governed historical-artifact reconciliation work described in the CICS repository's Phase 32D checkpoint.
-- The Shared RAG profile presents the project mainly as architecture and reconstruction design; its current README also records an extracted Python runtime and focused tests, while consumer integration and equivalence testing remain pending.
-- The PEIS profile cites a 149/149 test checkpoint as a milestone, but the current PEIS README explicitly says its substantial implementation paths are not yet connected into one verified end-to-end workflow.
-
-The KGI, Engineering RAG Corpus and DAIDP profiles also remain summaries that should be rechecked against their repositories before publication. These findings do not establish that the website copy has been corrected. Their maturity statements and cross-project relationships require periodic evidence-based review. Where a description differs from a project's current README, source, tests or status records, the underlying project evidence must be checked before the website copy is treated as current.
+The six project descriptions are editorial snapshots, not authoritative project status records. Preliminary comparisons identified potentially outdated CICS, RAGS and PEIS descriptions. Final corrections to all six profiles are deferred until the respective project reconciliations establish reliable current baselines.
 
 ## Preview the website
 
@@ -56,6 +54,42 @@ The historical archive includes recovered original website versions, source exce
 These recovered exports are preserved as historical evidence. Their presence does not make every statement current, establish that a proposal was accepted, or authorize public disclosure. The wider historical reconciliation remains incomplete; uncovered conversations, attachments, attribution questions, missing versions and publication/privacy review remain open in the reconciliation record.
 
 The previous account's central export remains outside this project. Current-account working exports in `extracted_chats/` are local and ignored for new commits. Older Git history may still contain transcript material, so a clone or repository history must be reviewed for privacy and publication risks before distribution.
+
+## Work in progress
+
+The latest recorded historical review checkpoint (2026-12-13, 16:45 Arizona) reports:
+
+| Review measure | Recorded status |
+| --- | --- |
+| Conversations screened | 1,081 |
+| JSON conversations selected for review | 113 |
+| Completed dialogue passes | 68 |
+| Pending or partial dialogue passes | 45 |
+| Source-index mappings | 970 |
+| Recovered original conversation exports | 42/42 verified against original Git blobs |
+
+These are checkpoint counts, not a new independent verification or a measure of overall project completion. Two additional inferred text-only conversations reached the end of their available text.
+
+Remaining work:
+
+- Resume the historical dialogue review at the recorded checkpoint and recover outstanding artifacts and versions without overwriting historical evidence.
+- Reconcile historical decisions, corrections, rejected proposals and unresolved requirements against the current website and prototype.
+- Resolve source attribution and attachment gaps where evidence permits.
+- Complete privacy and publication review, then present the reconciliation for owner acceptance before migration.
+- After the relevant ecosystem project reconciliations, update the website's project profiles and finalize the README and PROJECT_STATUS together.
+
+## Unknowns and unresolved decisions
+
+- Whether all relevant historical artifacts and original website versions can be recovered, including missing ZIPs and unverified uploads.
+- The account origin of conversation 6b184cdd and the exact source of certain historical rendered versions.
+- Which historical experience requirements remain in scope for the next maintained website version.
+- Final onboarding, navigation, visitor continuity, adaptive explanation and participation architecture.
+- The current live deployment source, configuration and release process.
+- The final public contact destination and which historical material, project details and progress evidence may be published.
+- Authoritative maturity and relationship descriptions for the six displayed projects, pending their own reconciliations.
+- The migration destination and treatment of sensitive Git history, pending owner review.
+
+No new website features, publication, migration or changes to project scope are authorized by this status update.
 
 ## Scope and status discipline
 
